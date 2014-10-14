@@ -4,7 +4,10 @@ The primary goal of this project is to make it foolishly easy to create Android 
 
 Note that this code is incomplete and contains bugs. It should be considered "beta" quality. Do not use this code while operating heavy equipment. Do not rely on this code for thesis or diploma work, as you will not graduate. Do not use this code if you're prone to whining about incomplete software that you download for free.
 
-We currently have no plans to make a version of the development environment (the PDE) that runs on the phone, but [https://play.google.com/store/apps/details?id=com.calsignlabs.apde APDE] is now on Google Play (I assume it's unofficial?) and you can do bugs etc on [https://github.com/Calsign/APDE GitHub].
+We currently have no plans to make a version of the development environment (the PDE) that runs on the phone, but the following unofficial apps are on Google Play:
+* [https://play.google.com/store/apps/details?id=com.calsignlabs.apde APDE]. Makes native Android apps. Bugs/source:  [https://github.com/Calsign/APDE on GitHub].
+* [https://play.google.com/store/apps/details?id=com.kwipi.processing_free An Editor for Processing]. This seems to be JavaScript mode. Source [https://github.com/kwipi/An-editor-for-Processing-Android on Github].
+* [https://play.google.com/store/apps/details?id=de.qdiiibp.processing Processing Android]. Again, JavaScript mode.
 
 =Instructions=
 
