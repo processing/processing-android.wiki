@@ -94,6 +94,7 @@ Before testing your sketch on your device, you must:
 ** ''Menu'' → ''Applications'' → ''Development'', then enable ''USB debugging''
 ** On the Nexus tablets, ''Settings'' → ''About tablet'', then click on the ''Build number'' seven times to activate USB debugging (so weird).
 * If you are running Windows or Linux, you need to read Google's [http://developer.android.com/tools/device.html Using Hardware Devices] documentation to install a special USB driver and take care of additional settings.
+* Connecting to Android Wear devices requires USB Debugging as well on your Wear device.  Further info on connecting to your Wear device can be found on Google's [https://developer.android.com/training/wearables/apps/creating.html Creating and Running a Wearable App]
 
 =Developing for Android=
 
@@ -116,6 +117,8 @@ Before testing your sketch on your device, you must:
 * Using <tt>createFont()</tt> (instead of <tt>loadFont()</tt>) can help improve text quality, particularly with 2D rendering. Use <tt>PFont.list()</tt> to get a list of available fonts on the system, and select one of those, or include a <tt>.ttf</tt> or <tt>.otf</tt> file in the data directory of your sketch.
 
 * Because all code for Android exists inside packages, any .java files included with your sketch that do not specify a package will be placed into the same package as the main class for your sketch. This breaks the "we won't touch .java files with the preprocessor" rule we have on the desktop side, but the alternatives are truly much worse. We simply don't support packages at this point on the desktop side, so don't get any weird ideas about adding package declarations to your .java files in general. If this bothers you deeply, <s>stop taking yourself so seriously</s> you'll probably be happier using Eclipse for development.
+
+* ADB (Android Debug Bridge) is a powerful command line powerful command line tool for debugging your Android application. The Processing IDE alone is not enough to debug reliably. More information on the ADB can be found on Google's [http://developer.android.com/tools/help/adb.html Android Debug Bridge] documentation.
 
 =Understanding changes to processing.core=
 A guide for the excited, hopeful, weary, and confused.
