@@ -62,7 +62,7 @@ To build for Android, select “Android” from the drop-down box in the toolba
 The Run and Export features change a bit in Android mode:
 
 * Run in Emulator - preprocess the current sketch, create an Android project, and run (debug) it in the Android emulator.
-* Run on Device - the same as Run, but run on a device (phone) that's attached by USB.
+* Run on Device - the same as Run, but run on a device (phone, tablet, etc) that's attached by USB.
 * Export Android Project - creates an 'android' folder that contains the files necessary to build an APK using Ant.
 * Export Signed Package - same as export, but creates a signed version of the 'release' build for the market. (not yet implemented, [http://code.google.com/p/processing/issues/detail?id=222 coming soon])
 
