@@ -93,7 +93,7 @@ Before testing your sketch on your device, you must:
 * Turn on "USB Debugging" on your device - this process varies by device and which version of the OS you have installed. Try one of the following:
 ** ''Menu'' → ''Applications'' → ''Development'', then enable ''USB debugging''
 ** On the Nexus tablets, ''Settings'' → ''About tablet'', then click on the ''Build number'' seven times to activate USB debugging (so weird).
-** Connecting to Android Wear devices requires USB Debugging as well on your Wear device.  Further info on connecting to your Wear device can be found on Google's [https://developer.android.com/training/wearables/apps/creating.html Creating and Running a Wearable App]
+** Connecting to Android Wear devices requires USB Debugging as well on your Wear device.  Further info on connecting to your Wear device can be found on Google's [https://developer.android.com/training/wearables/apps/bt-debugging.html Debugging over Bluetooth]
 * If you are running Windows or Linux, you need to read Google's [http://developer.android.com/tools/device.html Using Hardware Devices] documentation to install a special USB driver and take care of additional settings.
 
 
