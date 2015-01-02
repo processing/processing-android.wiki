@@ -118,7 +118,7 @@ Before testing your sketch on your device, you must:
 
 * Because all code for Android exists inside packages, any .java files included with your sketch that do not specify a package will be placed into the same package as the main class for your sketch. This breaks the "we won't touch .java files with the preprocessor" rule we have on the desktop side, but the alternatives are truly much worse. We simply don't support packages at this point on the desktop side, so don't get any weird ideas about adding package declarations to your .java files in general. If this bothers you deeply, <s>stop taking yourself so seriously</s> you'll probably be happier using Eclipse for development.
 
-* ADB (Android Debug Bridge) is a powerful command line tool for debugging your Android application. The Processing IDE alone is not enough to debug reliably. More information on the ADB can be found on Google's [http://developer.android.com/tools/help/adb.html Android Debug Bridge] documentation.
+* ADB (Android Debug Bridge) is a powerful command line tool for debugging/controlling your Android application. The Processing IDE alone is not enough to fully control your application. More information on the ADB can be found on Google's [http://developer.android.com/tools/help/adb.html Android Debug Bridge] documentation.
 
 =Understanding changes to processing.core=
 A guide for the excited, hopeful, weary, and confused.
