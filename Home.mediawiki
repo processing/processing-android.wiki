@@ -205,7 +205,7 @@ public boolean dispatchTouchEvent(MotionEvent event) {
 
 * The LEFT, RIGHT, UP and DOWN constants are mapped to the directional pad. To get the center button on the d-pad, use DPAD (added in revision 0190). Keep in mind that the meaning of UP, DOWN, LEFT and RIGHT can feel different based on the hardware: it might be a trackball, or an optical pad, or even hard buttons.
 
-  <source lang="processing">
+<source lang="processing">
   void keyPressed() {
     if (key == CODED) {
       if (keyCode == DPAD) {
@@ -221,11 +221,11 @@ public boolean dispatchTouchEvent(MotionEvent event) {
       }
     }
   }
-  </source>
+</source>
 
 * Starting with revision 0190, new constants for the BACK and MENU keys are available, as seen in this example:
 
-  <source lang="processing">
+<source lang="processing">
   void keyPressed() {
     if (key == CODED) {
       if (keyCode == BACK) {
@@ -236,7 +236,7 @@ public boolean dispatchTouchEvent(MotionEvent event) {
       }
     }
   }
-  </source>
+</source>
 
 Other key codes can be found in the Android documentation for [http://developer.android.com/reference/android/view/KeyEvent.html KeyEvent]. We're including what we feel are the essentials, so as not to pollute the namespace too much. To use one of those constants, you'd do something like the following, replacing KEYCODE_HOME with whatever other key code you wish. For instance, you might want KEYCODE_VOLUME_DOWN, KEYCODE_VOLUME_UP, KEYCODE_CAMERA, etc.
 
@@ -261,13 +261,13 @@ Other key codes can be found in the Android documentation for [http://developer.
   </source>
 
 * Android is even more particular about the "no variables in the <tt>size()</tt> method" rule found in the desktop version. This is because the <tt>size()</tt> method is actually removed from the sketch. Behind the scenes, source like: 
-  <source lang="processing">
+<source lang="processing">
   void setup() {
     size(displayWidth, displayHeight, P3D);
   }
-  </source>
+</source>
 will be removed from the source when it's preprocessed, and turned into:
-  <source lang="processing">
+<source lang="processing">
   void setup() {
   }
 
@@ -282,7 +282,7 @@ will be removed from the source when it's preprocessed, and turned into:
   public String sketchRenderer() {
     return P3D; 
   }
-  </source>
+</source>
 Basically, we opted not to duplicate the (error-prone) dark magic used in the desktop version to change the sketch size mid-setup. 
 
 * There are only two renderers on Android. If you specify JAVA2D (or no renderer at all), it will use the built-in Android 2D renderer. P2D, P3D and OPENGL specify graphics rendered OpenGL. 
@@ -292,11 +292,11 @@ Basically, we opted not to duplicate the (error-prone) dark magic used in the de
 * Because the <tt>size()</tt> command is handled by the preprocessor, <b>Eclipse users will have to write <tt>sketchWidth()</tt>, <tt>sketchHeight()</tt>, and <tt>sketchRenderer()</tt> methods</b> if they want to control the size. In most cases, you shouldn't need to mess with the size, but you may want to override the <tt>sketchRenderer()</tt> method so that you can use P3D. 
 
 * If you're more capable with Eclipse than reading comprehension, the previous points boil down to: When using Eclipse, 1) never call <tt>size()</tt>, 2) don't try to specify dimensions via sketchWidth/Height methods, and 3) if you want to use 3D instead of 2D, add this single method to your sketch:
-  <source lang="processing">
+<source lang="processing">
   public String sketchRenderer() {
     return P3D; 
   }
-  </source>
+</source>
 
 * Including both <tt>size()</tt> and the <tt>sketchXxxx()</tt> methods in a sketch will cause an error. Don't do that. 
 
@@ -305,15 +305,15 @@ Basically, we opted not to duplicate the (error-prone) dark magic used in the de
 * Use keypad 7 or keypad 9 to rotate the emulator one direction or another. Or if you don't have a keypad or numlock, like you're using a laptop from the all-knowing geniuses from Cupertino, then press Ctrl-F12 (Ctrl-Fn-F12 on OS X) to rotate the screen.
 
 * If you want to lock orientation to one direction, you can use one of the following commands inside setup(). These are new as of revision 0190.
-  <source lang="processing">
+<source lang="processing">
   orientation(PORTRAIT);  // the hamburger way
   orientation(LANDSCAPE);  // the hot dog way
-  </source>
+</source>
 
 * We considered using <tt>size()</tt> as a hint for whether the emulator should open in portrait or landscape mode, but decided against it because it 1) added additional complexity, and 2) there wasn't a good way to control what actually happened one you're started up. Would it lock in one orientation? Hm, too clever. Instead, we're keeping it simple and we'll play it by ear.
 
 * Screen density and pixels/dots per inch can vary greatly between devices. If you need specific information about density to make your application work, you can use the <tt>DisplayMetrics</tt> class from <tt>android.util</tt>. Use the following to get the density and densityDpi for the sketch:
-  <source lang="processing">
+<source lang="processing">
   // Place this at the top of your sketch
   import android.util.DisplayMetrics; 
 
@@ -324,7 +324,7 @@ Basically, we opted not to duplicate the (error-prone) dark magic used in the de
   int densityDpi = dm.densityDpi;
   println("density is " + density); 
   println("densityDpi is " + densityDpi);
-  </source>
+</source>
 The Android documentation describes the 'density' value like so:
 <blockquote>This is a scaling factor for the Density Independent Pixel unit, where one DIP is one pixel on an approximately 160 dpi screen (for example a 240x320, 1.5"x2" screen), providing the baseline of the system's display. Thus on a 160dpi screen this density value will be 1; on a 120 dpi screen it would be .75; etc.</blockquote>
 The <tt>densityDpi</tt> value is simply 160 on a 160dpi screen, and you can guess what it is on a 240dpi screen. More can be found in the <tt>[http://developer.android.com/reference/android/util/DisplayMetrics.html DisplayMetrics]</tt> documentation.
