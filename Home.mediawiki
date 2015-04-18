@@ -380,20 +380,20 @@ Note, however, that any of these examples will come later—once the software an
 In release 0193, examples have been added for the Compass and Accelerometer. These are very basic (and need additional improvements and API tweaks), but should be helpful for getting started.
 
 ===Contributed Library===
-The [http://ketaiLibrary.org Ketai library]
-is designed for working with Android sensors and devices in Processing. It includes [http://ketai.googlecode.com/svn/trunk/ketai/reference/overview-tree.html classes] and [http://code.google.com/p/ketai/source/browse/trunk/ketai/examples/ examples] for using device cameras, hardware sensors, multi-touch gestures, databases, and peer-to-peer networking via Bluetooth, WiFi, WiFi Direct, and NFC.
+The [http://ketai.org Ketai library]
+is designed for working with Android sensors and devices in Processing. It includes [http://ketai.org/reference/ classes] and [http://ketai.org/examples/ examples] for using device cameras, hardware sensors, multi-touch gestures, databases, and peer-to-peer networking via Bluetooth, WiFi, WiFi Direct, and NFC.
 * From [http://danielsauter.com/rad Daniel Sauter] and J. Duran
-** [http://ketai.googlecode.com/svn/trunk/ketai/reference/ketai/sensors/KetaiSensor.html KetaiSensor] ([http://code.google.com/p/ketai/source/browse/trunk/ketai/examples/Accelerometer/Accelerometer.pde accelerometer], [http://code.google.com/p/ketai/source/browse/trunk/ketai/examples/Gyroscope/Gyroscope.pde gyroscope], [http://code.google.com/p/ketai/source/browse/trunk/ketai/examples/MultipleSensors/MultipleSensors.pde multiple sensors])
-** [http://ketai.googlecode.com/svn/trunk/ketai/reference/ketai/sensors/KetaiLocation.html KetaiLocation] ([http://code.google.com/p/ketai/source/browse/trunk/ketai/examples/LocationDistance/LocationDistance.pde location and distance])
-** [http://ketai.googlecode.com/svn/trunk/ketai/reference/ketai/camera/KetaiCamera.html KetaiCamera] ([http://code.google.com/p/ketai/source/browse/trunk/ketai/examples/CameraGettingStarted/CameraGettingStarted.pde getting started])
-** [http://ketai.googlecode.com/svn/trunk/ketai/reference/ketai/cv/facedetector/KetaiSimpleFace.html KetaiSimpleFace] ([http://code.google.com/p/ketai/source/browse/trunk/ketai/examples/FaceDetector/FaceDetector.pde detection])
-** [http://ketai.googlecode.com/svn/trunk/ketai/reference/ketai/ui/KetaiGesture.html KetaiGesture] ([http://code.google.com/p/ketai/source/browse/trunk/ketai/examples/Gestures/Gestures.pde multi-touch])
-** [http://ketai.googlecode.com/svn/trunk/ketai/reference/ketai/net/bluetooth/KetaiBluetooth.html KetaiBluetooth] ([http://code.google.com/p/ketai/source/browse/trunk/ketai/examples/BluetoothCursors/BluetoothCursors.pde connect and broadcast])
-** [http://ketai.googlecode.com/svn/trunk/ketai/reference/ketai/ui/KetaiList.html KetaiList] ([http://code.google.com/p/ketai/source/browse/trunk/ketai/examples/UI/UI.pde ui list])
-** [http://ketai.googlecode.com/svn/trunk/ketai/reference/ketai/ui/KetaiKeyboard.html KetaiKeyboard] ([http://code.google.com/p/ketai/source/browse/trunk/ketai/examples/UI/UI.pde ui keyboard and vibrate])
-** [http://ketai.googlecode.com/svn/trunk/ketai/reference/ketai/data/KetaiSQLite.html KetaiSQLite] ([http://code.google.com/p/ketai/source/browse/trunk/ketai/examples/SQLite/SQLite.pde database])
-** [http://ketai.googlecode.com/svn/trunk/ketai/reference/ketai/net/wifidirect/KetaiWiFiDirect.html KetaiWiFiDirect] ([http://code.google.com/p/ketai/source/browse/trunk/ketai/examples/WiFiDirect_remoteCursor/WiFiDirect_remoteCursor.pde networking])
-** [http://ketai.googlecode.com/svn/trunk/ketai/reference/ketai/net/nfc/KetaiNFC.html KetaiNFC] ([http://code.google.com/p/ketai/source/browse/trunk/ketai/examples/NFCRead/NFCRead.pde read] and [http://code.google.com/p/ketai/source/browse/trunk/ketai/examples/NFCWrite/NFCWrite.pde write tags], [http://code.google.com/p/ketai/source/browse/trunk/ketai/examples/NFCBeam/NFCBeam.pde beam])
+** [http://ketai.org/reference/sensors/ KetaiSensor] ([http://ketai.org/examples/accelerometer/ accelerometer], [http://ketai.org/examples/gyroscope/ gyroscope], [http://ketai.org/examples/multiplesensors/ multiple sensors])
+** [http://ketai.org/reference/sensors/location/ KetaiLocation] ([http://ketai.org/examples/locationdistance/ location and distance])
+** [http://ketai.org/reference/camera/] ([http://ketai.org/examples/cameragettingstarted/ getting started])
+** [http://ketai.org/reference/cv/ketaisimpleface/ KetaiSimpleFace] ([http://ketai.org/examples/facedetector/ detection])
+** [http://ketai.org/reference/ui/ketaigesture/ KetaiGesture] ([http://ketai.org/examples/gestures/ multi-touch])
+** [http://ketai.org/reference/netbluetooth/ketai-bluetooth/ KetaiBluetooth] ([http://ketai.org/examples/bluetoothcursors/ connect and broadcast])
+** [http://ketai.org/reference/ui/ketailist/ KetaiList] ([http://ketai.org/examples/ui/ ui list])
+** [http://ketai.org/reference/ui/ketaikeyboard/ KetaiKeyboard] ([http://ketai.org/examples/ui/ ui keyboard and vibrate])
+** [http://ketai.org/reference/data/ketaisqlite/ KetaiSQLite] ([http://ketai.org/examples/sqlite/ database])
+** [http://ketai.org/reference/net/wifidirect/ KetaiWiFiDirect] ([http://ketai.org/examples/wifidirect-remotecursor/ networking])
+** [http://ketai.org/reference/netnfc/ KetaiNFC] ([http://ketai.org/examples/nfcread/ read] and [http://ketai.org/examples/nfcwrite/ write tags], [http://ketai.org/examples/nfcbeam/ beam])
 
 ===Contributed Examples===
 
