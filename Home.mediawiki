@@ -425,8 +425,6 @@ Ok, so you're smarter than the rest of us, and are using Eclipse/Android Studio.
 
 * Instead of a 'data' folder, use the 'assets' folder. If you're converting a Processing project, rename your data folder to assets. Or if you have files you'd like to get at with <tt>loadStrings()</tt>, put them in the assets folder.
 
-* [http://forum.processing.org/topic/android-processing-in-eclipse A thread on the Processing forums] has a discussion on getting up and running with Processing+Android in Eclipse. [http://blog.onthewings.net/2013/04/25/setting-up-a-processing-android-project-in-eclipse/ This solution] works well as of this writing (July 2013, Android v4.2).
-
 * For nearly everything else, you're on your own. The point of the PDE is to not have to use something like Eclipse. When you shoot yourself in the foot, don't complain to us when it hurts. Don't take your guns to town, son. Leave your guns at home, Bill.
 
 =Integrating with other Android code=
