@@ -410,17 +410,15 @@ is designed for working with Android sensors and devices in Processing. It inclu
 ** [http://www.akeric.com/blog/?p=1334 Making the phone vibrate], Mar 2011
 ** [http://www.akeric.com/blog/?p=1313 Accessing the sensors] (accelerometer, magnetic field, etc.), Mar 2011
 
-=Using Eclipse for Development=
+=Using Eclipse/Android Studio for Development=
 
-Ok, so you're smarter than the rest of us, and are using Eclipse. Some notes for you, bigshot:
+Ok, so you're smarter than the rest of us, and are using Eclipse/Android Studio. Some notes for you, bigshot:
 
-* The tutorial on how to use Eclipse with Processing has nothing to do with developing for Android. You should only use Eclipse for Android development if you've already spent time learning how to develop Android applications using Eclipse (separately from Processing), and want to make use of the Processing core library. Android development in Eclipse is significantly more difficult than desktop Processing/Java development with Eclipse. Take time to learn it if you're going this route: get a book, read some Android development tutorials, etc.
+* You should only use Eclipse/Android Studio for Android development if you've already spent time learning how to develop Android applications using Eclipse/Android Studio (separately from Processing), and want to make use of the Processing core library. Android development in Eclipse/Android Studio is significantly more difficult than desktop Processing/Java development with Eclipse. Take time to learn it if you're going this route: get a book, read some Android development tutorials, etc.
 
-* See the section above regarding how the <tt>size()</tt> command is handled.
+* In case you already know how to develop Android apps using these advanced IDEs, it is not that difficult either. All our core code is bundled inside the **android-core.zip** file. You just need to rename this file to **android-core.jar** and add it as a dependency to your project. Step by step procedure for both the IDEs is as follows :
 
 * Instead of a 'data' folder, use the 'assets' folder. If you're converting a Processing project, rename your data folder to assets. Or if you have files you'd like to get at with <tt>loadStrings()</tt>, put them in the assets folder.
-
-* The best way to make an Android application is to use Subclipse to check out the source for processing/android/core as its own project in Eclipse. Call that project android-core. Then create a new Android project using the Eclipse ADT, and include android-core as a 'required project'. 
 
 * [http://forum.processing.org/topic/android-processing-in-eclipse A thread on the Processing forums] has a discussion on getting up and running with Processing+Android in Eclipse. [http://blog.onthewings.net/2013/04/25/setting-up-a-processing-android-project-in-eclipse/ This solution] works well as of this writing (July 2013, Android v4.2).
 
