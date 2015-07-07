@@ -416,7 +416,10 @@ Ok, so you're smarter than the rest of us, and are using Eclipse/Android Studio.
 
 * You should only use Eclipse/Android Studio for Android development if you've already spent time learning how to develop Android applications using Eclipse/Android Studio (separately from Processing), and want to make use of the Processing core library. Android development in Eclipse/Android Studio is significantly more difficult than desktop Processing/Java development with Eclipse. Take time to learn it if you're going this route: get a book, read some Android development tutorials, etc.
 
-* In case you already know how to develop Android apps using these advanced IDEs, it is not that difficult either. All our core code is bundled inside the '''android-core.zip''' file. You just need to rename this file to **android-core.jar** and add it as a dependency to your project. Step by step procedure for both the IDEs is as follows :
+* In case you already know how to develop Android apps using these advanced IDEs, it is not that difficult either. All our core code is bundled inside the '''android-core.zip''' file. You just need to rename this file to '''android-core.jar''' and add it as a dependency to your project. Step by step procedure for both the IDEs is as follows :
+
+## Testing numbered list
+## again testing numbered list
 
 * Instead of a 'data' folder, use the 'assets' folder. If you're converting a Processing project, rename your data folder to assets. Or if you have files you'd like to get at with <tt>loadStrings()</tt>, put them in the assets folder.
 
