@@ -418,8 +418,8 @@ Ok, so you're smarter than the rest of us, and are using Eclipse/Android Studio.
 
 * In case you already know how to develop Android apps using these advanced IDEs, it is not that difficult either. All our core code is bundled inside the '''android-core.zip''' file. You just need to rename this file to '''android-core.jar''' and add it as a dependency to your project. Step by step procedure for both the IDEs is as follows :
 
-## Testing numbered list
-## again testing numbered list
+## Make sure you have a file '''android-core.zip''' inside '''sketchbook/modes/AndroidMode/''' directory. If not, probably you haven't downloaded the Android mode yet.
+## Create an Android project if you haven't already created one.
 
 * Instead of a 'data' folder, use the 'assets' folder. If you're converting a Processing project, rename your data folder to assets. Or if you have files you'd like to get at with <tt>loadStrings()</tt>, put them in the assets folder.
 
