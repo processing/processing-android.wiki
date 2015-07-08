@@ -25,7 +25,7 @@ This is probably your actual aim if you left PDE and started the development in 
 For embedding it in our app, we need to create an Android Activity and attach this fragment to the Activity :
 # Create a new Activity the normal way.
 # Now, create a layout file having the following element. This element can be the root view or may be inside another view:
-<code>
-\<FrameLayout android:id="@+id/container" android:layout_width="match_parent"
+<code lang="html4strict">
+<FrameLayout android:id="@+id/container" android:layout_width="match_parent"
         android:layout_height="match_parent" /&gt;
 </code>
