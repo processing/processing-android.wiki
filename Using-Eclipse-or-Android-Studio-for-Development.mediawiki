@@ -22,4 +22,10 @@ For nearly everything else, you're on your own. The point of the PDE is to not h
 ===Embedding the processing sketch in your own Android app===
 This is probably your actual aim if you left PDE and started the development in Eclipse/Android Studio. Let us start with what an sketch actually is. A sketch is nothing but an instance of the [https://github.com/processing/processing-androidPApplet/blob/master/core/src/processing/core/PApplet.java PApplet] class. PApplet class itself extends the Android's [http://developer.android.com/reference/android/app/Fragment.html Fragment] class. So basically, our sketch class is a child class of Fragment.
 
-For embedding it in our app, we need to create an Android Activity and attach this fragment to the Activity. 
+For embedding it in our app, we need to create an Android Activity and attach this fragment to the Activity :
+# Create a new Activity the normal way.
+# Now, create a layout file having the following element. This element can be the root view or may be inside another view:
+<code>
+<FrameLayout android:id="@+id/container" android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+</code>
