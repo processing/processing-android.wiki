@@ -1,1 +1,0 @@
-===Using Eclipse/Android Studio for Development===
