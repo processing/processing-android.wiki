@@ -14,6 +14,7 @@ In case you already know how to develop Android apps using these advanced IDEs, 
 ## For Eclipse : Open eclipse. Now right click on the jar file and then select '''Build Path > Add to Build Path'''.
 ## For Android Studio : Either restart the studio or resync the gradle files.
 
-Instead of a 'data' folder, use the 'assets' folder. If you're converting a Processing project, rename your data folder to assets. Or if you have files you'd like to get at with <tt>loadStrings()</tt>, put them in the assets folder.
+
+Also, note that instead of the 'data' folder, you have to use the 'assets' folder. If you're converting a Processing project, rename your data folder to assets. Or if you have files you'd like to get at with <tt>loadStrings()</tt>, put them in the assets folder.
 
 For nearly everything else, you're on your own. The point of the PDE is to not have to use something like Eclipse. When you shoot yourself in the foot, don't complain to us when it hurts. Don't take your guns to town, son. Leave your guns at home, Bill.
