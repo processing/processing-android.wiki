@@ -52,7 +52,7 @@ For embedding it in our app, we need to create an Android Activity and attach th
       }
   }
   ```
-4. Inside our activity, we need to inflate the above class. Add the following code to your activity's `onCreate()` method :
+4. Inside our activity, we need to inflate the above class. Add the following code to the activity's `onCreate()` method :
 
   ```
   FragmentManager fragmentManager = getFragmentManager();
@@ -61,3 +61,5 @@ For embedding it in our app, we need to create an Android Activity and attach th
                 .replace(R.id.container, fragment)
                 .commit();
   ```
+
+For a working implementation of the above tutorial, have a look at this demo - https://github.com/omerjerk/ProcessingAndroidDemo
