@@ -26,8 +26,38 @@ For embedding it in our app, we need to create an Android Activity and attach th
 
 1. Create a new Activity the normal way.
 2. Now, create a layout file having the following element. This element can be the root view or may be inside another view:
-```
-<FrameLayout android:id="@+id/container" 
-        android:layout_width="match_parent"
-        android:layout_height="match_parent" />
-```
+
+  ```
+  <FrameLayout android:id="@+id/container" 
+      android:layout_width="match_parent"
+      android:layout_height="match_parent" />
+  ```
+3. Create a new class which extends PApplet and have the following methods:
+  ```
+  public class Sketch extends PApplet {
+      @Override
+      public void settings() {
+          //Call size/fullscreen from here
+          size(1000, 1000, P2D);
+      }
+      
+      @Override
+      public void setup() {
+          //Initialize one time stuffs here
+      }
+
+      @Override
+      public void draw() {
+          //Finally draw from here
+      }
+  }
+  ```
+4. Inside our activity, we need to inflate the above class. Add the following code to your activity's `onCreate()` method :
+
+  ```
+  FragmentManager fragmentManager = getFragmentManager();
+  Fragment fragment = new Sketch();
+  fragmentManager.beginTransaction()
+                .replace(R.id.container, fragment)
+                .commit();
+  ```
