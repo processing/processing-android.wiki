@@ -23,6 +23,7 @@ For nearly everything else, you're on your own. The point of the PDE is to not h
 This is probably your actual aim if you left PDE and started the development in Eclipse/Android Studio. Let us start with what an sketch actually is. A sketch is nothing but an instance of the [PApplet](https://github.com/processing/processing-androidPApplet/blob/master/core/src/processing/core/PApplet.java) class. PApplet class itself extends the Android's [Fragment](http://developer.android.com/reference/android/app/Fragment.html) class. So basically, our sketch class is a child class of Fragment.
 
 For embedding it in our app, we need to create an Android Activity and attach this fragment to the Activity :
+
 1. Create a new Activity the normal way.
 2. Now, create a layout file having the following element. This element can be the root view or may be inside another view:
 ```
