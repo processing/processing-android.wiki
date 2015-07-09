@@ -101,9 +101,9 @@ Before testing your sketch on your device, you must:
 
 * The emulator stays running, even after you hit stop. This is because it takes a fortnight to launch the emulator. You don't have that kind of time.
 
-* We're only supporting Android 2.3.3 (API 10) and later. After years of supporting Java 1.1, we're not going to start out this Android effort by supporting already abandoned (by Google) versions of the OS. It's already difficult enough supporting a myriad of devices, screen resolutions, and installed features across what's currently available. And it's only going to get <s>worse</s> better.
+* We're only supporting Android 3.0.x (API 11) and later. After years of supporting Java 1.1, we're not going to start out this Android effort by supporting already abandoned (by Google) versions of the OS. It's already difficult enough supporting a myriad of devices, screen resolutions, and installed features across what's currently available. And it's only going to get <s>worse</s> better.
 
-* We had hoped to support Android 2.2 (Froyo, API 8), since it's still (as of March 2012) running 25% of the devices out there, but starting with 2.0a5, we'll only be supporting Android 2.3.3 (Gingerbread, API 10) and later. Due to a major API omission in the OpenGL bindings before 2.3, we can't support the earlier OS. There could be ways around this, or we could require 2.3 only when using OpenGL, but we don't have enough (any) developers to support this sort of thing. 
+* As of today (July 2015), Gingerbread and lower versions have 5.9% market share and we don't see the point of supporting these versions. Also, we have modified PApplet such that now it extends Fragment class which is only available onwards Honeycomb. This was another reason to take this decision. We could've used support library but managing the proper version and license was another pain.
 
 * As of 2.0b7, you can place files in a 'res' folder inside your sketch and they'll be copied to the Android build for use. Note that this copying happens *after* files are built and moved to res, so make sure you don't have files with the same names as those used by Processing (the default layout, icons, etc), *or* make sure that you know what you're doing. This was implemented to address issue 767, which was about NFC support and other hardware libraries.
 
