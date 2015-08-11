@@ -271,16 +271,8 @@ will be removed from the source when it's preprocessed, and turned into:
   void setup() {
   }
 
-  public int sketchWidth() {
-    return displayWidth;
-  }
-
-  public int sketchHeight() {
-    return displayHeight;
-  }
-
-  public String sketchRenderer() {
-    return P3D; 
+  public void settings() {
+    size(displayWidth, displayHeight, P3D);
   }
 </source>
 Basically, we opted not to duplicate the (error-prone) dark magic used in the desktop version to change the sketch size mid-setup. 
