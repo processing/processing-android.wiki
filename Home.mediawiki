@@ -403,7 +403,8 @@ is designed for working with Android sensors and devices in Processing. It inclu
 ** [http://www.akeric.com/blog/?p=1313 Accessing the sensors] (accelerometer, magnetic field, etc.), Mar 2011
 
 =Using Eclipse/Android Studio for Development=
-[https://github.com/processing/processing-android/wiki/Using-Eclipse-or-Android-Studio-for-Development Read Here]
+
+Please refer to [https://github.com/processing/processing-android/wiki/Using-Eclipse-or-Android-Studio-for-Development this section] in the wiki on how to use Eclipse or Android Studio. It also describes the technique to embed a Processing sketch inside a larger android app.
 
 =Integrating with other Android code=
 
