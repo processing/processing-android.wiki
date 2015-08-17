@@ -41,7 +41,7 @@ You will now see all hidden files on your system; the .bash_profile file is like
 =Linux Users=
 64-bit Linux users should also install 32-bit compatibility libraries using something like the following on the command line (up to Ubuntu 12.04):
  sudo apt-get install ia32-libs
-In newer versions of Ubuntu, you can use the multiarch packages, as described [here](http://stackoverflow.com/questions/23182765/how-to-install-ia32-libs-in-ubuntu-14-04-lts-trusty-tahr).
+In newer versions of Ubuntu, you can use the multiarch packages, as described [http://stackoverflow.com/questions/23182765/how-to-install-ia32-libs-in-ubuntu-14-04-lts-trusty-tahr here].
 More about platform-specific issues can be found in the links to Google's documentation (above).
 
 =Download=
