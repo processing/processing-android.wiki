@@ -426,9 +426,9 @@ So for the time being, we've made the decision to get Android up and running for
 It's a lot more fun to share your applications with other people. I'll build out this section as we clear up the features that make it easier to publish your apps on the market (or to make them available yourself from a web page). You might want to read Google's guidelines on [http://developer.android.com/guide/publishing/preparing.html Preparing to Publish].
 
 ===Signing===
-To publish with the market, your application must be signed. At the moment, you can “Export” your code, and self-sign it by following [http://developer.android.com/guide/publishing/app-signing.html these instructions] from Google. We're also working on [http://code.google.com/p/processing/issues/detail?id=222 an easier method] to do this from within the PDE.
+To publish with the market, your application must be signed. You can use the "Export Signed Package" option in the File Menu to do it. The first time Processing will create a keystore for you, and the only required information you need to provide is the keystore password. Optionally, you can also enter first and last name, organization unit and name, city, state, and country code. The next time you use the export option, you would only need to enter the password, unless you choose to reset it, in which case you will be able to set a new password and all additional information if you want to. Once signed, the package will be available in the android/bin subfolder, inside the sketch folder, with the name <sketch name>-release-signed.apk
 
-A great, clear instruction on signing and deploying your app you can find [http://www.akeric.com/blog/?p=1352 here]! (added by RvG)
+You can also “Export” your code, and self-sign it by following [http://developer.android.com/guide/publishing/app-signing.html these instructions] from Google. A great, clear instruction on signing and deploying your app you can find [http://www.akeric.com/blog/?p=1352 here]! (added by RvG)
 
 ===Icons===
 Starting with revision 0190, it's possible to specify an icon that goes with your sketch. Actually Android wants lots of icons, which cover the varying screen resolutions where your app might show up, and the different contexts (launcher icons or a long list) where your app might be used. 
