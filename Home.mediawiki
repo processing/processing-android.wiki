@@ -39,8 +39,9 @@ You will now see all hidden files on your system; the .bash_profile file is like
 "/Developer/AndroidSDK" should be the path to your Android installation folder; the other path's on the second line are folders within the SDK folder. Save the .bash_profile file. To hide hidden files again, use the above commands with FALSE instead of TRUE.
 
 =Linux Users=
-64-bit Linux users should also install 32-bit compatibility libraries using something like the following on the command line:
+64-bit Linux users should also install 32-bit compatibility libraries using something like the following on the command line (up to Ubuntu 12.04):
  sudo apt-get install ia32-libs
+In newer versions of Ubuntu, you can use the multiarch packages, as described [here](http://stackoverflow.com/questions/23182765/how-to-install-ia32-libs-in-ubuntu-14-04-lts-trusty-tahr).
 More about platform-specific issues can be found in the links to Google's documentation (above).
 
 =Download=
