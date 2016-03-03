@@ -411,7 +411,7 @@ Please refer to [https://github.com/processing/processing-android/wiki/Using-Ecl
 
 We definitely '''do not''' recommend incorporating Android GUI components into Processing sketches. The drawing model is incompatible, and like using AWT/Swing components can cause trouble with the desktop version of Processing, the same issues apply here: they might work in some cases, but will be inconsistent across other devices and/or Android OS versions.
 
-Because a Processing sketch is an Android [Fragment](http://developer.android.com/guide/components/fragments.html), it's a non-trivial task to embed a Processing sketch within another application. In a future release, we'd like to support this better ([http://code.google.com/p/processing/issues/detail?id=212 issue 212]), however it's quite difficult in the meantime. For instance:
+Because a Processing sketch is an Android [http://developer.android.com/guide/components/fragments.html Fragment], it's a non-trivial task to embed a Processing sketch within another application. In a future release, we'd like to support this better ([http://code.google.com/p/processing/issues/detail?id=212 issue 212]), however it's quite difficult in the meantime. For instance:
 
 * We could make a sketch into a “SurfaceView”, but because 2D and 3D drawing surfaces on Android have different base classes, it would require us to duplicate all of the base implementation into two versions. 
 
@@ -419,7 +419,7 @@ Because a Processing sketch is an Android [Fragment](http://developer.android.co
 
 * Similarly, for implementing wallpapers or widgets, they also have a different base class, which would mean additional duplication.
 
-These issues are not insurmountable, since we could heavily refactor the PApplet code so that the Activity class is a much thinner layer, and to make a series of base classes that handle 2D, 3D, Wallpaper, and Widget. However, this is a very large undertaking, and is a huge departure from the desktop version, which means a lot more code for us to maintain. Where “us” is a couple people working (largely) in their free time. 
+These issues are not insurmountable, since we could heavily refactor the PApplet code so that the Fragment class is a much thinner layer, and to make a series of base classes that handle 2D, 3D, Wallpaper, and Widget. However, this is a very large undertaking, and is a huge departure from the desktop version, which means a lot more code for us to maintain. Where “us” is a couple people working (largely) in their free time. 
 
 So for the time being, we've made the decision to get Android up and running for the vast majority of Processing users first, and once that's reached a state where we're happy with it, we can address these issues in a future release.
 
