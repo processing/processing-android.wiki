@@ -35,18 +35,7 @@ The following are basic Processing-based projects for Eclipse and Android Studio
     - the class containing the [https://github.com/codeanticode/Android-Test-Eclipse/blob/master/src/devel/android_test_eclipse/Sketch.java Processing sketch], extending PApplet (and hence Fragment).
     - for [https://github.com/codeanticode/Android-Test-Eclipse/blob/master/src/devel/android_test_eclipse/MainActivity.java main activity], so that it creates the sketch fragment in its onCreate() method
     - The [https://github.com/codeanticode/Android-Test-Eclipse/blob/master/AndroidManifest.xml main manifest file], where we need to specify the main and launcher activity with the intent filter:
-```
-<intent-filter>
-    <action android:name="android.intent.action.MAIN" />
-    <category android:name="android.intent.category.LAUNCHER" />
-</intent-filter>    
-```   
-    - The [https://github.com/codeanticode/Android-Test-Eclipse/blob/master/res/layout/activity_main.xml layout file], to make sure that the Processing fragment uses the entire screen with the following frame layout:
-```
-<FrameLayout android:id="@+id/container" 
-    android:layout_width="match_parent"
-    android:layout_height="match_parent" />
-```
+    - The [https://github.com/codeanticode/Android-Test-Eclipse/blob/master/res/layout/activity_main.xml layout file], to make sure that the Processing fragment uses the entire screen with a frame layout.
     - Maybe adding some missing constants referenced by the manifest, such the title of the main activity in the [https://github.com/codeanticode/Android-Test-Eclipse/blob/master/res/values/strings.xml strings file]. Seems that sometimes Eclipse adds these definitions automatically, but not always.
 
 It is worth noting that one could just add the android-core source as a dependency to the project (instead of the android-core.jar file as explained so far), and making sure that it is added to the Order and Export list in the Java Build Path. By doing this, you can debug Processing's core libraries from Eclipse, and maybe help us with developing the mode and fixing bugs :-)
