@@ -19,6 +19,27 @@ Also, note that instead of the 'data' folder, you have to use the 'assets' folde
 
 For nearly everything else, you're on your own. The point of the PDE is to not have to use something like Eclipse. When you shoot yourself in the foot, don't complain to us when it hurts. Don't take your guns to town, son. Leave your guns at home, Bill.
 
+# Sample projects for Eclipse and Android Studio
+
+The following are basic Processing-based projects for Eclipse and Android Studio that include a minimal sketch. These can be used as the starting point for full apps.
+
+# Eclipse
+
+[Sample project for Eclipse]. This project was created with Mars.2 Release (4.5.2). The basic steps to create this project are:
+
+1. Create a New Project from the File Menu, and selecting "Android Application Project" under the Android category.
+2. Using the project creation wizard, set the Application options (name, project name, package name, SDKs, and Theme), and check the "Create Activity" box in the final step (although the activity can be added separately later using Eclipse's creation wizard again. 
+3. When creating the activity there is no need to add a fragment to it, since we will create manually as a subclass of PApplet. The "Blank Activity" option should be enough. 
+4. Copy android-core.zip into the libs folder of the project, rename it to .jar, and add it to the Java Build Path, as indicated above.
+5. The files that need to be created/modified manually are:
+    - the class containing the Processing sketch, extending PApplet (and hence Fragment).
+    - the one for main activity, so that it creates the sketch fragment in its onCreate() method
+    - The main manifest file, where we need to specify the main and launcher activity.
+    - The layout file, to make sure that the Processing fragment uses the entire screen.
+    - Maybe adding some missing string referenced by the manifest, such the title of the main activity. Seems that sometimes Eclipse adds these definitions automatically, but not always.
+
+It is worth noting that one could just add the android-core source as a dependency to the project (instead of the android-core.jar file as explained so far), and making sure that it is added to the Order and Export list in the Java Build Path. By doing this, you can debug Processing's core libraries from Eclipse, and maybe help us with developing the mode and fixing bugs :-)
+
 # Embedding the processing sketch in your own Android app
 This is probably your actual aim if you left PDE and started the development in Eclipse/Android Studio. Let us start with what an sketch actually is. A sketch is nothing but an instance of the [PApplet](https://github.com/processing/processing-android/blob/master/core/src/processing/core/PApplet.java) class. PApplet class itself extends the Android's [Fragment](http://developer.android.com/reference/android/app/Fragment.html) class. So basically, our sketch class is a child class of Fragment.
 
