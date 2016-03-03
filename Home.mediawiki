@@ -11,23 +11,21 @@ We currently have no plans to make a version of the development environment (the
 
 =Instructions=
 
-Download and install the Android SDK from [http://developer.android.com/sdk/ here]. Instead of the default “ADT Bundle” link, click “Use an Existing IDE” toward the bottom of the page, and then click the “Download the SDK Tools” button.
+After installing the mode through the Contribution Manager, you should be able to enable it in the mode selector in the PDE's toolbar. The first time you switch into the mode, if will ask to either automatically download and install the Android SDK, or select an already installed SDK. 
 
-After downloading, follow Google's instructions [http://developer.android.com/sdk/installing/index.html here] and then for the [http://developer.android.com/sdk/installing/adding-packages.html Adding Platforms and Packages] section, do the following:
+==Instructions==
+
+To manually install the SDK, download the SDK from [http://developer.android.com/sdk/installing/index.html?pkg=tools this link]. After downloading, follow Google's instructions [http://developer.android.com/sdk/installing/index.html here] and then for the [http://developer.android.com/sdk/installing/adding-packages.html Adding Platforms and Packages] section, do the following:
 
 * Underneath “Tools”, check the box for “Android SDK Platform-tools”. (The “Android SDK Tools” item will already be installed.)
 
-* Beneath “Android 2.3.3 (API 10)”, select “SDK Platform”. (As of Processing 2.0b7, you no longer need to include the “Google APIs” item.)
+* Beneath “Android 4.0.4 (API 15)”, select “SDK Platform”. The “Google APIs” item is not needed.
 
 * On Windows, select “Google USB Driver” beneath “Extras”.
 
-At the right is an image of what it looks like on Windows (current as of December 2012). If any of the items above are missing from the list, use the checkboxes next to “Show” at the bottom of the window.
+You can install other versions of the Android API as well, but you must include version 15. Also note that these revisions are for the individual "SDK Platforms" (which refer to Android OS versions), which is different from the revision numbers (see the Rev. column in the GUI) on the "Android SDK Tools" mentioned above. Confusing? Yes. 
 
-You can install other versions of the Android API as well, but you must include version 10. You can't install API 13 or 14 or 17 just because it's newer. Also note that these revisions are for the individual "SDK Platforms" (which refer to Android OS versions), which is different from the revision numbers (see the Rev. column in the GUI) on the "Android SDK Tools" mentioned above. Confusing? Yes. 
-
-In keeping with the spirit of the Processing project, we hope to remove the Android SDK installation step from the download/install process ([https://github.com/processing/processing-android/issues/21 Issue 21]). If you'd like to see that done faster, help us implement it!
-
-=Mac Users=
+==Mac Users==
 Depending on your installation, you may need to update or create a .bash_profile file so the Android SDK can be found. Since this is a hidden file, open the Terminal and type the following command:
  defaults write com.apple.Finder AppleShowAllFiles TRUE
 Then restart the Finder to see hidden files:
@@ -38,7 +36,7 @@ You will now see all hidden files on your system; the .bash_profile file is like
  export PATH=/Developer/AndroidSDK/platform-tools:/Developer/AndroidSDK/tools:$PATH
 "/Developer/AndroidSDK" should be the path to your Android installation folder; the other path's on the second line are folders within the SDK folder. Save the .bash_profile file. To hide hidden files again, use the above commands with FALSE instead of TRUE.
 
-=Linux Users=
+==Linux Users==
 64-bit Linux users should also install 32-bit compatibility libraries using something like the following on the command line (up to Ubuntu 12.04):
  sudo apt-get install ia32-libs
 In newer versions of Ubuntu, you can use the multiarch packages, as described [http://stackoverflow.com/questions/23182765/how-to-install-ia32-libs-in-ubuntu-14-04-lts-trusty-tahr here].
@@ -48,17 +46,13 @@ More about platform-specific issues can be found in the links to Google's docume
 
 <b>The latest releases of Processing can be found on the [http://processing.org/download main download page].</b> 
 
-Due to significant SDK changes by Google, <em>Processing 2.0a7 (and later) <b>requires</b> Android SDK Tools revision 20 (or later).</em> Later versions of Google's tools may break this release of Processing, but I'll do my best to keep things up to date.
-
-Note that due to major changes by Google to the Android dev tools, <b>Android mode in older versions of Processing do not work.</b> For best results, use the latest that's on the download page.
-
 Please do not use earlier releases and older SDKs. Help us out by using the most current release and [http://code.google.com/p/processing/issues/entry filing a bug] if you run into a problem.
 
 Read the [http://processing.googlecode.com/svn/trunk/processing/build/shared/revisions.txt revisions.txt] document in the download to find out what's new and old in this release.
 
 =Android Mode=
 
-To build for Android, select “Android” from the drop-down box in the toolbar (by default it reads “Standard”). This places the current editor window into Android mode. To show you that you've now entered a new world, the window will also get a lot more green.
+To build for Android, select “Android” from the drop-down box in the toolbar (by default it reads “Java”). This places the current editor window into Android mode. To show you that you've now entered a new world, the window will also get a lot more green.
 
 The Run and Export features change a bit in Android mode:
 
