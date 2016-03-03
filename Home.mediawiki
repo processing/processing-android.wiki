@@ -11,7 +11,7 @@ We currently have no plans to make a version of the development environment (the
 
 =Instructions=
 
-After installing the mode through the Contribution Manager, you should be able to enable it in the mode selector in the PDE's toolbar. The first time you switch into the mode, if will ask to either automatically download and install the Android SDK, or select an already installed SDK. 
+After installing the mode through the Contribution Manager, you should be able to enable it through the mode selector in the PDE's toolbar. The first time you switch into the mode, if will ask to either automatically download and install the Android SDK, or select an already installed SDK. 
 
 ==Manual SDK Installation==
 
