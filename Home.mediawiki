@@ -13,7 +13,7 @@ We currently have no plans to make a version of the development environment (the
 
 After installing the mode through the Contribution Manager, you should be able to enable it in the mode selector in the PDE's toolbar. The first time you switch into the mode, if will ask to either automatically download and install the Android SDK, or select an already installed SDK. 
 
-==Instructions==
+==Manual SDK Installation==
 
 To manually install the SDK, download the SDK from [http://developer.android.com/sdk/installing/index.html?pkg=tools this link]. After downloading, follow Google's instructions [http://developer.android.com/sdk/installing/index.html here] and then for the [http://developer.android.com/sdk/installing/adding-packages.html Adding Platforms and Packages] section, do the following:
 
@@ -25,7 +25,7 @@ To manually install the SDK, download the SDK from [http://developer.android.com
 
 You can install other versions of the Android API as well, but you must include version 15. Also note that these revisions are for the individual "SDK Platforms" (which refer to Android OS versions), which is different from the revision numbers (see the Rev. column in the GUI) on the "Android SDK Tools" mentioned above. Confusing? Yes. 
 
-==Mac Users==
+===Mac Users===
 Depending on your installation, you may need to update or create a .bash_profile file so the Android SDK can be found. Since this is a hidden file, open the Terminal and type the following command:
  defaults write com.apple.Finder AppleShowAllFiles TRUE
 Then restart the Finder to see hidden files:
@@ -36,7 +36,7 @@ You will now see all hidden files on your system; the .bash_profile file is like
  export PATH=/Developer/AndroidSDK/platform-tools:/Developer/AndroidSDK/tools:$PATH
 "/Developer/AndroidSDK" should be the path to your Android installation folder; the other path's on the second line are folders within the SDK folder. Save the .bash_profile file. To hide hidden files again, use the above commands with FALSE instead of TRUE.
 
-==Linux Users==
+===Linux Users===
 64-bit Linux users should also install 32-bit compatibility libraries using something like the following on the command line (up to Ubuntu 12.04):
  sudo apt-get install ia32-libs
 In newer versions of Ubuntu, you can use the multiarch packages, as described [http://stackoverflow.com/questions/23182765/how-to-install-ia32-libs-in-ubuntu-14-04-lts-trusty-tahr here].
