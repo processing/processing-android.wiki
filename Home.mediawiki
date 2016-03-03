@@ -411,7 +411,7 @@ Please refer to [https://github.com/processing/processing-android/wiki/Using-Ecl
 
 We definitely '''do not''' recommend incorporating Android GUI components into Processing sketches. The drawing model is incompatible, and like using AWT/Swing components can cause trouble with the desktop version of Processing, the same issues apply here: they might work in some cases, but will be inconsistent across other devices and/or Android OS versions.
 
-Because a Processing sketch is an Android [http://developer.android.com/guide/components/fragments.html Fragment], it is possible to embed a Processing sketch within another application by doing some extra work, however, we don't offer embedding support neither in the Processing API nor the PDE. You would need to figure out the details on your own, and use a more advanced IDE such as Eclipse or Android Studio. Please refer to [https://github.com/processing/processing-android/wiki#using-eclipseandroid-studio-for-development this section] in the wiki on how to setup these IDEs to develop Processing-based apps.
+Because a Processing sketch is an Android [http://developer.android.com/guide/components/fragments.html Fragment], it is possible to embed a Processing sketch within another application by doing some extra work, however, we don't offer embedding support neither in the Processing API nor the PDE. You would need to figure out the details on your own, and use a more advanced IDE such as Eclipse or Android Studio. Please refer to [https://github.com/processing/processing-android/wiki/Using-Eclipse-or-Android-Studio-for-Development] of the wiki on how to setup these IDEs to develop Processing-based apps.
 
 =Distributing Apps=
 
