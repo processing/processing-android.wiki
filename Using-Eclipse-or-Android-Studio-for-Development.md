@@ -21,9 +21,9 @@ For nearly everything else, you're on your own. The point of the PDE is to not h
 
 The following are basic Processing-based projects for Eclipse and Android Studio that include a minimal sketch. These can be used as the starting point for full apps.
 
-# Eclipse
+## Eclipse
 
-[Sample project for Eclipse](https://github.com/codeanticode/processing-android-3.0-samples/tree/master/eclipse-sample). This project was created with Mars.2 Release (4.5.2). The basic steps to create this project are:
+[Sample project for Eclipse](https://github.com/codeanticode/processing-android-3.0-samples/tree/master/eclipse-sample). This project was created with Mars.2 Release (4.5.2), using the latest available version of the [ADT plugin for Eclipse](http://developer.android.com/tools/help/adt.html). The basic steps to create this project are:
 
 1. Create a New Project from the File Menu, and selecting "Android Application Project" under the Android category.
 2. Using the project creation wizard, set the Application options (name, project name, package name, SDKs, and Theme), and check the "Create Activity" box in the final step (although the activity can be added separately later using Eclipse's creation wizard again. 
@@ -38,6 +38,17 @@ The following are basic Processing-based projects for Eclipse and Android Studio
     - Hide the action bar by adding the appropriate customization in the [default style](https://github.com/codeanticode/processing-android-3.0-samples/blob/master/eclipse-sample/res/values/styles.xml).
 
 You could also just add the android-core source as a dependency to the project (instead of the android-core.jar file as explained so far), and making sure that it is added to the Order and Export list in the Java Build Path. By doing this, you can debug Processing's core libraries from Eclipse, and maybe help us with developing the mode and fixing bugs :-)
+
+## Android Studio
+
+[Android Studio](http://developer.android.com/sdk/index.html) is the default IDE from Google to develop Processing apps, with the ADT plugin for Eclipse [no longer supported](http://android-developers.blogspot.com/2015/06/an-update-on-eclipse-android-developer.html). This [sample project for AS](https://github.com/codeanticode/processing-android-3.0-samples/tree/master/androidstudio-sample) was created using AS 1.5.1. As for the general steps to create a project to use Processing in AS, you first need to start a new project with an empty activity, and then add the Processing's [sketch class](https://github.com/codeanticode/processing-android-3.0-samples/blob/master/androidstudio-sample/app/src/main/java/com/example/androidstudiosample/Sketch.java) and a minimal [main activity](https://github.com/codeanticode/processing-android-3.0-samples/blob/master/androidstudio-sample/app/src/main/java/com/example/androidstudiosample/MainActivity.java) to launch the fragment containing the sketch. The project depends on android-core.jar, which can be obtained from by simply renaming the android-core.zip file bundled with the mode, copying it into the app/libs folder, as explained earlier, and adding it as module dependency. You might also need to edit a few more files so the project is properly configured:
+
+- The [main manifest file](https://github.com/codeanticode/processing-android-3.0-samples/blob/master/androidstudio-sample/app/src/main/AndroidManifest.xml), where we need to specify the main and launcher activity with the intent filter:
+    - The [layout file](https://github.com/codeanticode/processing-android-3.0-samples/blob/master/androidstudio-sample/app/src/main/res/layout/activity_main.xml), to make sure that the Processing fragment uses the entire screen with a frame layout.
+    - The [strings file](https://github.com/codeanticode/processing-android-3.0-samples/blob/master/androidstudio-sample/app/src/main/res/values/strings.xml), to set the name of the app and its main activity.
+    - Change the [default style](https://github.com/codeanticode/processing-android-3.0-samples/blob/master/androidstudio-sample/app/src/main/res/values/styles.xml) to hide the action bar.
+
+
 
 # Embedding the processing sketch in your own Android app
 This is probably your actual aim if you left PDE and started the development in Eclipse/Android Studio. Let us start with what an sketch actually is. A sketch is nothing but an instance of the [PApplet](https://github.com/processing/processing-android/blob/master/core/src/processing/core/PApplet.java) class. PApplet class itself extends the Android's [Fragment](http://developer.android.com/reference/android/app/Fragment.html) class. So basically, our sketch class is a child class of Fragment.
