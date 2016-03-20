@@ -35,6 +35,7 @@ The following are basic Processing-based projects for Eclipse and Android Studio
     - The [main manifest file](https://github.com/codeanticode/processing-android-3.0-samples/blob/master/eclipse-sample/AndroidManifest.xml), where we need to specify the main and launcher activity with the intent filter:
     - The [layout file](https://github.com/codeanticode/processing-android-3.0-samples/blob/master/eclipse-sample/res/layout/activity_main.xml), to make sure that the Processing fragment uses the entire screen with a frame layout.
     - Maybe adding some missing constants referenced by the manifest, such the title of the main activity in the [strings file](https://github.com/codeanticode/processing-android-3.0-samples/blob/master/eclipse-sample/res/values/strings.xml). Seems that sometimes Eclipse adds these definitions automatically, but not always.
+    - Hide the action bar by adding the appropriate customization in the [default style](https://github.com/codeanticode/processing-android-3.0-samples/blob/master/eclipse-sample/res/values/styles.xml).
 
 You could also just add the android-core source as a dependency to the project (instead of the android-core.jar file as explained so far), and making sure that it is added to the Order and Export list in the Java Build Path. By doing this, you can debug Processing's core libraries from Eclipse, and maybe help us with developing the mode and fixing bugs :-)
 
