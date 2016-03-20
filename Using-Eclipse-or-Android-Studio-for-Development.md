@@ -1,7 +1,5 @@
 # Using Eclipse/Android Studio for Development
 
-Ok, so you're smarter than the rest of us, and are using Eclipse/Android Studio. Some notes for you, bigshot.
-
 You should only use Eclipse/Android Studio for Android development if you've already spent time learning how to develop Android applications using Eclipse/Android Studio (separately from Processing), and want to make use of the Processing core library. Android development in Eclipse/Android Studio is significantly more difficult than desktop Processing/Java development with Eclipse. Take time to learn it if you're going this route: get a book, read some Android development tutorials, etc.
 
 In case you already know how to develop Android apps using these advanced IDEs, it is not that difficult either. All our core code is bundled inside the **android-core.zip** file. You just need to rename this file to **android-core.jar** and add it as a dependency to your project. Step by step procedure for both the IDEs is as follows :
@@ -38,7 +36,7 @@ The following are basic Processing-based projects for Eclipse and Android Studio
     - The [layout file](https://github.com/codeanticode/Android-Test-Eclipse/blob/master/res/layout/activity_main.xml), to make sure that the Processing fragment uses the entire screen with a frame layout.
     - Maybe adding some missing constants referenced by the manifest, such the title of the main activity in the [strings file](https://github.com/codeanticode/Android-Test-Eclipse/blob/master/res/values/strings.xml). Seems that sometimes Eclipse adds these definitions automatically, but not always.
 
-It is worth noting that one could just add the android-core source as a dependency to the project (instead of the android-core.jar file as explained so far), and making sure that it is added to the Order and Export list in the Java Build Path. By doing this, you can debug Processing's core libraries from Eclipse, and maybe help us with developing the mode and fixing bugs :-)
+You could also just add the android-core source as a dependency to the project (instead of the android-core.jar file as explained so far), and making sure that it is added to the Order and Export list in the Java Build Path. By doing this, you can debug Processing's core libraries from Eclipse, and maybe help us with developing the mode and fixing bugs :-)
 
 # Embedding the processing sketch in your own Android app
 This is probably your actual aim if you left PDE and started the development in Eclipse/Android Studio. Let us start with what an sketch actually is. A sketch is nothing but an instance of the [PApplet](https://github.com/processing/processing-android/blob/master/core/src/processing/core/PApplet.java) class. PApplet class itself extends the Android's [Fragment](http://developer.android.com/reference/android/app/Fragment.html) class. So basically, our sketch class is a child class of Fragment.
