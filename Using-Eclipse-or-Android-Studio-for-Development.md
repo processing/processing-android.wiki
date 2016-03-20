@@ -23,18 +23,18 @@ The following are basic Processing-based projects for Eclipse and Android Studio
 
 # Eclipse
 
-[Sample project for Eclipse](https://github.com/codeanticode/Android-Test-Eclipse). This project was created with Mars.2 Release (4.5.2). The basic steps to create this project are:
+[Sample project for Eclipse](https://github.com/codeanticode/processing-android-3.0-samples/tree/master/eclipse-sample). This project was created with Mars.2 Release (4.5.2). The basic steps to create this project are:
 
 1. Create a New Project from the File Menu, and selecting "Android Application Project" under the Android category.
 2. Using the project creation wizard, set the Application options (name, project name, package name, SDKs, and Theme), and check the "Create Activity" box in the final step (although the activity can be added separately later using Eclipse's creation wizard again. 
 3. When creating the activity you don't need to add a fragment to it, since you will create it manually as a subclass of PApplet. The "Blank Activity" option should be enough. 
 4. Copy android-core.zip into the libs folder of the project, rename it to .jar, and add it to the Java Build Path, as indicated above.
 5. The files that need to be created/modified manually are:
-    - the class containing the [Processing sketch](https://github.com/codeanticode/Android-Test-Eclipse/blob/master/src/devel/android_test_eclipse/Sketch.java), extending PApplet (and hence Fragment).
-    - for [main activity](https://github.com/codeanticode/Android-Test-Eclipse/blob/master/src/devel/android_test_eclipse/MainActivity.java), so that it creates the sketch fragment in its onCreate() method
-    - The [main manifest file](https://github.com/codeanticode/Android-Test-Eclipse/blob/master/AndroidManifest.xml), where we need to specify the main and launcher activity with the intent filter:
-    - The [layout file](https://github.com/codeanticode/Android-Test-Eclipse/blob/master/res/layout/activity_main.xml), to make sure that the Processing fragment uses the entire screen with a frame layout.
-    - Maybe adding some missing constants referenced by the manifest, such the title of the main activity in the [strings file](https://github.com/codeanticode/Android-Test-Eclipse/blob/master/res/values/strings.xml). Seems that sometimes Eclipse adds these definitions automatically, but not always.
+    - the class containing the [Processing sketch](https://github.com/codeanticode/processing-android-3.0-samples/blob/master/eclipse-sample/src/com/example/eclipse_sample/Sketch.java), extending PApplet (and hence Fragment).
+    - for [main activity](https://github.com/codeanticode/processing-android-3.0-samples/blob/master/eclipse-sample/src/com/example/eclipse_sample/MainActivity.java), so that it creates the sketch fragment in its onCreate() method
+    - The [main manifest file](https://github.com/codeanticode/processing-android-3.0-samples/blob/master/eclipse-sample/AndroidManifest.xml), where we need to specify the main and launcher activity with the intent filter:
+    - The [layout file](https://github.com/codeanticode/processing-android-3.0-samples/blob/master/eclipse-sample/res/layout/activity_main.xml), to make sure that the Processing fragment uses the entire screen with a frame layout.
+    - Maybe adding some missing constants referenced by the manifest, such the title of the main activity in the [strings file](https://github.com/codeanticode/processing-android-3.0-samples/blob/master/eclipse-sample/res/values/strings.xml). Seems that sometimes Eclipse adds these definitions automatically, but not always.
 
 You could also just add the android-core source as a dependency to the project (instead of the android-core.jar file as explained so far), and making sure that it is added to the Order and Export list in the Java Build Path. By doing this, you can debug Processing's core libraries from Eclipse, and maybe help us with developing the mode and fixing bugs :-)
 
