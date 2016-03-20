@@ -28,7 +28,7 @@ The following are basic Processing-based projects for Eclipse and Android Studio
 1. Create a New Project from the File Menu, and selecting "Android Application Project" under the Android category.
 2. Using the project creation wizard, set the Application options (name, project name, package name, SDKs, and Theme), and check the "Create Activity" box in the final step (although the activity can be added separately later using Eclipse's creation wizard again. 
 3. When creating the activity you don't need to add a fragment to it, since you will create it manually as a subclass of PApplet. The "Blank Activity" option should be enough. 
-4. Copy android-core.zip into the libs folder of the project, rename it to .jar, and add it to the Java Build Path, as indicated above.
+4. Copy android-core.zip into the libs folder of the project, rename it to .jar, and add it to the Java Build Path, as indicated in the first section of this page.
 5. The files that need to be created/modified manually are:
     - the class containing the [Processing sketch](https://github.com/codeanticode/processing-android-3.0-samples/blob/master/eclipse-sample/src/com/example/eclipse_sample/Sketch.java), extending PApplet (and hence Fragment).
     - for [main activity](https://github.com/codeanticode/processing-android-3.0-samples/blob/master/eclipse-sample/src/com/example/eclipse_sample/MainActivity.java), so that it creates the sketch fragment in its onCreate() method
