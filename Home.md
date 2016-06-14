@@ -10,4 +10,4 @@ This wiki is concerned with the development of the Processing for Android projec
 
 [[Building Processing for Android|Building-Processing-for-Android]]: How to build the mode and the core library
 
-[[Old wiki|Old-Wiki]]: Contents of the old wiki page (with information relevant up to version 0250 of the mode)
+[[Old wiki|Old-Wiki]]: Contents of the old wiki page (pre-0251)
