@@ -6,6 +6,6 @@ This wiki is concerned with the development of the Processing for Android projec
 
 [[Copyright & Licensing|Copyright-&-Licensing]]: Copyright and licensing information
 
-[[Core library structure|core-library-structure]]: How the core library is organized 
+[[Core library structure|Core-Library-Structure]]: How the core library is organized 
 
-[[Building Processing for Android|building-processing-android]]: How to build the mode and the core library
+[[Building Processing for Android|Building-Processing-for-Android]]: How to build the mode and the core library
