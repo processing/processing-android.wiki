@@ -9,3 +9,5 @@ This wiki is concerned with the development of the Processing for Android projec
 [[Core library structure|Core-Library-Structure]]: How the core library is organized 
 
 [[Building Processing for Android|Building-Processing-for-Android]]: How to build the mode and the core library
+
+[[Old wiki|Old-Wiki]]: Contents of the old wiki page
