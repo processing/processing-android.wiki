@@ -405,7 +405,7 @@ In case you already know how to develop Android apps using these advanced IDEs, 
 
 * Make sure you have a file '''android-core.zip''' inside '''sketchbook/modes/AndroidMode/''' directory. If not, probably you haven't downloaded the Android mode yet.
 * Create an Android project if you haven't already created one.
-* In case of Eclipse, copy '''android-core.zip''' to <project-root>/libs folder and in case of Android Studio, copy this it to <project-root>/app/libs folder. In both cases, create the '''libs''' folder if it doesn't exist already.
+* In case of Eclipse, copy '''android-core.zip''' to '''<project-root>/libs''' folder and in case of Android Studio, copy this it to '''<project-root>/libs''' folder. In both cases, create the '''libs''' folder if it doesn't exist already.
 * Rename '''android-core.zip''' to '''android-core.jar'''.
 * Now,
 ** For Eclipse : Open eclipse. Now, right click on the jar file and then select '''Build Path > Add to Build Path'''.
