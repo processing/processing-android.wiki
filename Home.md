@@ -4,7 +4,7 @@ Processing for Android is technically two separate things: a programming mode fo
 
 This wiki is concerned with the development of the Processing for Android project, either the mode itself or the core library. For detailed information (installation guide, tutorials, etc.), on how to use the Android mode to write your own sketches, please refer to the [official site](http://android.processing.org/).
 
-[[Copyright & License|Copyright-license]]: Copyright and licensing information
+[[Copyright & Licensing|Copyright-&-Licensing]]: Copyright and licensing information
 
 [[Core library structure|core-library-structure]]: How the core library is organized 
 
