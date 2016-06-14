@@ -1,0 +1,1 @@
+Here we will list the steps to build the Android Mode and the core library.
