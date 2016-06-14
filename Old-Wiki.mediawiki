@@ -422,7 +422,6 @@ The following are basic Processing-based projects for Android Studio and Eclipse
 ===Android Studio===
 
 [http://developer.android.com/sdk/index.html Android Studio] is the default IDE from Google to develop Processing apps, with the ADT plugin for Eclipse [http://android-developers.blogspot.com/2015/06/an-update-on-eclipse-android-developer.html no longer supported]. This [https://github.com/codeanticode/processing-android-3.0-samples/tree/master/androidstudio-sample sample project for AS] was created using AS 1.5.1. As for the general steps to use Processing in AS:
- 
 * Create a new project with an empty activity, and then add the Processing's [https://github.com/codeanticode/processing-android-3.0-samples/blob/master/androidstudio-sample/app/src/main/java/com/example/androidstudiosample/Sketch.java sketch class] and a minimal [https://github.com/codeanticode/processing-android-3.0-samples/blob/master/androidstudio-sample/app/src/main/java/com/example/androidstudiosample/MainActivity.java main activity] to launch the fragment containing the sketch.
 * The project depends on android-core.jar, which can be obtained from by simply renaming the android-core.zip file bundled with the mode, copying it into the app/libs folder, as explained earlier, and adding it as module dependency. 
 * You might also need to edit a few more files so the project is properly configured:
