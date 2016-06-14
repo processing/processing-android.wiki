@@ -7,4 +7,4 @@ The Android core library follows very closely the structure of the Java core lib
 
 ## Differences between versions 3 and 4 of the mode
 
-The version 4.0 of the mode introduces significant changes in the structure of the core library in order to support wallpapers, watch faces, and Cardboard apps. 
+The version 4.0 of the mode introduces significant changes in the structure of the core library in order to support wallpapers, watch faces, and Cardboard apps. PApplet simply extends Object, and contains a surface instance of type PSurface. PSurface holds the activity associated with the PApplet (in the case of regular sketches), or the service (for wallpapers and watch faces), the corresponding surface view, and the rendering thread.
