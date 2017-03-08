@@ -1,8 +1,10 @@
 The Android core library follows very closely the structure of the Java core library. It is organized in four main packages:
 
+* processing.android: Classes that wrap the Android components and services required to create a Processing app, wallpaper, or watch face: PFragment, PWallpaper, etc. They should not be used directly from the sketch.
 * processing.core: Basic Processing classes, including PApplet, PGraphics, PImage, and PFont.
 * processing.data: Data handling classes and utilities: Table, XML, JSONObject, etc.
-* processing.event: All related to event handling: Event, KeyEvent, MouseEvent, and others.
+* processing.event: All related to event handling: Event, KeyEvent, MouseEvent, and TouchEvent.
+* processing.a2d: The classes implementing the Android2D rendererer: PGraphicsAndroid2D, PSurfaceAndroid2D, etc.
 * processing.opengl: The classes implementing the OpenGL renderer: PGraphicsOpenGL, PGraphics2D, PGraphics3D, PShader, PGL.
 
 ## Differences between versions 3 and 4 of the mode
