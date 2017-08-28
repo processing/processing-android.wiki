@@ -8,7 +8,7 @@
 
 ### Eclipse
 2. Import the repo into Eclipse:
-~Import > Projects from Git > Existing local repository > Select Processing folder > Import existing eclipse project~
+_Import > Projects from Git > Existing local repository > Select Processing folder > Import existing eclipse project_
 3. Select:
     * processing-app
     * processing-core
