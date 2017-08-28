@@ -13,7 +13,7 @@ _Import > Projects from Git > Existing local repository > Select Processing fold
     * processing-java (Select the option with path processing/java)
 3. Right click the processing-app project and select _Run As > Java Application > “Base - processing.app”_
 
-### IntellJ
+### IntelliJ
 2. Import the repo into IntelliJ: _Import Project > Select Processing folder > Import from external model (Eclipse)_
 3. In the “Select Eclipse projects to import” window, select
     * processing-app 
