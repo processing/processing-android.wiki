@@ -6,25 +6,25 @@
 
 ```git clone https://github.com/processing/processing.git --depth 1```
 
-### ECLIPSE
+### Eclipse
 2. Import the repo into Eclipse:
 Import > Projects from Git > Existing local repository > Select Processing folder > Import existing eclipse project
 3. Select:
-processing-app
-processing-core
-processing-java (Select the option with path processing/java)
+  * processing-app
+  * processing-core
+  * processing-java (Select the option with path processing/java)
 3. Right click the processing-app project and select Run As > Java Application > “Base - processing.app”
 
-### INTELLIJ
+### IntellJ
 2. Import the repo into IntelliJ:
 Import Project > Select Processing folder > Import from external model (Eclipse)
 3. In the “Select Eclipse projects to import” window, select
-processing-app 
-processing-core
-processing-java (java)
+  * processing-app 
+  * processing-core
+  * processing-java (java)
 3. Goto Run > Edit Configurations and create a new Application configuration.
-  a. Set “Main class” to “Base (processing.app)”
-  b. And “Use classpath of module” to “processing-app”
+  1. Set “Main class” to “Base (processing.app)”
+  2. And “Use classpath of module” to “processing-app”
 			
 ## Setting up Processing Android
 
