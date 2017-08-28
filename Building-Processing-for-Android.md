@@ -2,17 +2,17 @@
 
 ## Setting up Processing
 
-1. Since we only require processing as a dependency, perform a shallow clone of the processing repo and build it by running ant in the processing/build folder, as [detailed in the build instructions for Processing](https://github.com/processing/processing/wiki/Build-Instructions)
+1. Since we only require processing as a dependency, perform a shallow clone of the processing repo and build it by running ant in the processing/build folder, as [detailed in the build instructions for Processing](https://github.com/processing/processing/wiki/Build-Instructions):
 
 ```git clone https://github.com/processing/processing.git --depth 1```
 
 ### Eclipse
 2. Import the repo into Eclipse:
-Import > Projects from Git > Existing local repository > Select Processing folder > Import existing eclipse project
+~Import > Projects from Git > Existing local repository > Select Processing folder > Import existing eclipse project~
 3. Select:
-  * processing-app
-  * processing-core
-  * processing-java (Select the option with path processing/java)
+    * processing-app
+    * processing-core
+    * processing-java (Select the option with path processing/java)
 3. Right click the processing-app project and select Run As > Java Application > “Base - processing.app”
 
 ### IntellJ
