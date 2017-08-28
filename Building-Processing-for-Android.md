@@ -40,7 +40,7 @@ First of all, download and install the Android SDK. All you need are the command
 
 ```-Dusemode=processing.mode.android.AndroidMode:${resource_loc:/android-mode}``` 
 
-as VM arguments.
+    as VM arguments.
 7. Run the “ant dist” command in the processing-android root folder
 8. Start processing-app from the run menu. The Android Mode should now be present in the Mode menu.
 9. In order to run a debug session including breakpoints in the source code, add the processing and processing-android folders in the Source tab of Run Configurations dialog
