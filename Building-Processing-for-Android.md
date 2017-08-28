@@ -36,22 +36,14 @@ First of all, download and install the Android SDK. All you need are the command
 6. Add/Edit the Run Configuration to the processing-app needed to load the Android mode from the development repository:
     1. Right click on the processing-app project, and select _Run As...|Run Configurations_
     2. Create a new run configuration or edit the existing configuration, making sure it has processing-app as the project, and processing.app.Base as the main class.
-    3. In the arguments tab, enter 
-
-```-Dusemode=processing.mode.android.AndroidMode:${resource_loc:/android-mode}``` 
-
-    as VM arguments.
-7. Run the “ant dist” command in the processing-android root folder
+    3. In the arguments tab, enter ```-Dusemode=processing.mode.android.AndroidMode:${resource_loc:/android-mode}``` as VM arguments.
+7. Run the “ant dist” command in the processing-android root folder.
 8. Start processing-app from the run menu. The Android Mode should now be present in the Mode menu.
-9. In order to run a debug session including breakpoints in the source code, add the processing and processing-android folders in the Source tab of Run Configurations dialog
+9. In order to run a debug session including breakpoints in the source code, add the processing and processing-android folders in the Source tab of Run Configurations dialog.
 
 ## IntelliJ
 1. Go to _File > Project Structure > Modules > Add > Import Module > Select Processing-Android folder > Import module from external model (Eclipse) > Select all projects_
-2. Go to _File > Settings > Appearance & Behaviour > Path Variables_ and set the ANDROIDJAR variable’s(create if not present) value to the android.jar file located in the platforms/android-xx folder of your android sdk (where xx is the Android API level). Also create a new variable called PROC_AND(or anything you want) and set its value to your processing-android folder
-3. Run the ant command in the processing-android/core folder to build the core library first then “ant dist” in the processing-android root folder
-4. Set the VM options parameter of the run configuration to 
-
-```-Dusemode=processing.mode.android.AndroidMode:$VAR$```
-
-Replace VAR with the variable you created in step-2 (PROC_AND). 
+2. Go to _File > Settings > Appearance & Behaviour > Path Variables_ and set the ANDROIDJAR variable’s(create if not present) value to the android.jar file located in the platforms/android-xx folder of your android sdk (where xx is the Android API level). Also create a new variable called PROC_AND(or anything you want) and set its value to your processing-android folder.
+3. Run the ant command in the processing-android/core folder to build the core library first then “ant dist” in the processing-android root folder.
+4. Set the VM options parameter of the run configuration to ```-Dusemode=processing.mode.android.AndroidMode:$VAR$```. Replace VAR with the variable you created in step 2 (PROC_AND). 
 6. Run the project. The Android Mode should now be present in the Mode menu.
