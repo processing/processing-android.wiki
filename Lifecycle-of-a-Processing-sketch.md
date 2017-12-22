@@ -89,6 +89,16 @@ public class Sketch extends PApplet {
 
 You will notice that the sketch code is different from what we originally wrote in the PDE. It is all included in a subclass of PApplet, which is the base class containing most of the Processing API. Another detail is that the fullScreen() call was moved from setup() into settings(). We will see why in a bit. These transformations in the code are carried out by the Processing pre-processor, which makes sure that our Processing sketch (which as it is is not 100% syntactically valid Java) is ready to be compiled by the standard Java compiler.
 
+The important part in the Main Activity code is the three lines at the end of the onCreate() method:
 
+```
+sketch = new Sketch();
+PFragment fragment = new PFragment(sketch);
+fragment.setView(frame, this);
+```
+
+There, we are creating an instance of our sketch and the containing [PFragment](https://github.com/processing/processing-android/blob/master/core/src/processing/android/PFragment.java) (which is a subclass of Android's Fragment, specialized to contain Processing sketches and part of the Processing core library for Android), passing the sketch to the fragment, and then setting the [FrameLayout](https://developer.android.com/reference/android/widget/FrameLayout.html) [view object](https://developer.android.com/reference/android/view/View.html) we created earlier. With these steps, our sketch will be properly initialized and the rendering thread will be launched when the onCreateView() of the PFragment:
+
+![Fragment lifecycle](https://developer.android.com/images/fragment_lifecycle.png)
 
 
