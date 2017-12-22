@@ -19,6 +19,8 @@ Processing will automatically convert this code into a valid Android project, wh
 
 For the code above, Processing will generate two separate java files, one holding the sketch itself and another the [main activity](https://developer.android.com/reference/android/app/Activity.html) that will launch the sketch inside a [fragment](https://developer.android.com/guide/components/fragments.html) that contains nothing but our sketch:
 
+### Main Activity: 
+
 ```java
 package core_debug;
 
@@ -64,6 +66,8 @@ public class MainActivity extends AppCompatActivity {
   }
 }
 ```
+
+### Processing sketch: 
 
 ```java
 package core_debug;
