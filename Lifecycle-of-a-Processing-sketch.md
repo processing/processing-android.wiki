@@ -87,5 +87,8 @@ public class Sketch extends PApplet {
 }
 ```
 
+You will notice that the sketch code is different from what we originally wrote in the PDE. It is all included in a subclass of PApplet, which is the base class containing most of the Processing API. Another detail is that the fullScreen() call was moved from setup() into settings(). We will see why in a bit. These transformations in the code are carried out by the Processing pre-processor, which makes sure that our Processing sketch (which as it is is not 100% syntactically valid Java) is ready to be compiled by the standard Java compiler.
+
+
 
 
