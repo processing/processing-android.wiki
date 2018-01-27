@@ -1,6 +1,6 @@
 ## Setting up Processing
 
-1. Since we only require Processing as a dependency, perform a shallow clone of the processing repo and build it by running ant in the processing/build folder, as detailed in the [build instructions for Processing](https://github.com/processing/processing/wiki/Build-Instructions):
+1. Since we only require [processing](https://github.com/processing/processing) as a dependency, perform a shallow clone of the processing repo and build it by running ant in the processing/build folder, as detailed in the [build instructions for Processing](https://github.com/processing/processing/wiki/Build-Instructions):
 
 ```git clone https://github.com/processing/processing.git --depth 1```
 
@@ -47,3 +47,23 @@ First of all, download and install the Android SDK. All you need are the command
 3. Run the ant command in the processing-android/core folder to build the core library first then “ant dist” in the processing-android root folder.
 4. Set the VM options parameter of the run configuration to ```-Dusemode=processing.mode.android.AndroidMode:$VAR$```. Replace VAR with the variable you created in step 2 (e.g.: PROC_AND). 
 6. Run the project. The Android Mode should now be present in the Mode menu.
+
+### Ant and Gradle
+
+In case you want to build Processing for Android, including the mode, core and VR libraries, and SDK updater tool, from the command line, all you need to do after cloning the processing and processing-android repos is to change to the root of processing-android and type:
+
+```
+ant dist
+```
+
+to build using Ant (the ant binary must be in the path), or:
+
+```
+./gradlew dist
+```
+
+to build using Gradle Wrapper, which downloads and install all required Gradle files. If you already have Gradle installed in your system, you can just do:
+
+```
+./gradle dist
+```
