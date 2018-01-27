@@ -10,6 +10,6 @@ This wiki is concerned with the development of the Processing for Android projec
 
 [[Building Processing for Android|Building-Processing-for-Android]]: How to build the mode and the core library
 
-[[Building Maven artifacts|Building-Maven-artifacts]: How to build core and VR artifacts to upload to a Maven repo
+[[Building Maven artifacts|Building-Maven-artifacts]]: How to build core and VR artifacts to upload to a Maven repo
 
 [[Old wiki|Old-Wiki]]: Contents of the old wiki page (prior to 13 June 2016)
