@@ -1,3 +1,5 @@
+The [newbuild branch](https://github.com/processing/processing-android/tree/newbuild) has greatly updated the Processing for Android build system. It is now primarily based on Gradle (ant support was removed because there are many critical steps, particularly related to dependency resolution, that cannot be easily implemented with Ant), and it includes Android Studio sample projects for developing and testing the core and VR libraries. Eclipse projects for the Android mode and the SDK Uploaded tool are provided.
+
 ## Building everything with Gradle
 
 The build system uses gradle to build processing core and mode, the vr library, and the SDK Downloader tool, and to create the
