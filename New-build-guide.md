@@ -51,7 +51,7 @@ Note that the ant build scripts are no longer provided to build the mode or core
 
 Import the folder studio into Android Studio, okay the Gradle Sync dialog that shows next, and wait for Android Studio to download all the dependencies. You should get a project space like this:
 
-[Image]
+![Core and VR projects in Android Studio](http://android.processing.org/imgs/android_studio_core.png)
 
 where you can run the provided sample apps (simple and vrcube), add new apps, and modify and debug the core and vr libraries. The processing-core and processing-vr Android library projects simply point to the source folders in core/src and mode/libraries/vr/src, so any changes in the source code files in those locations will affect the sample apps.
 
