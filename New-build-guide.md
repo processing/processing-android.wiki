@@ -95,7 +95,7 @@ _Import > Projects from Git > Existing local repository > Select Processing fold
 8. In order to run a debug session including breakpoints in the source code, add the processing and processing-android folders in the Source tab of Run Configurations dialog.
 9. You could create a builder that created the mode distribution before launching the Processsing app, as suggested [here](https://stackoverflow.com/a/1560844) (did not test it).
 
-## Using IntelliJ to run the mode
+## Running the Android mode from IntelliJ
 
 The Android mode source can be imported into a new IntelliJ project quite easily. As with Eclipse, we need to clone the Processing repo first. Then:
 
