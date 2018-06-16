@@ -125,21 +125,29 @@ These are some special tasks that only need to be run occasionally to update the
 
 ### Update Gradle wrapper for entire project:
 
-https://docs.gradle.org/2.4/release-notes.html#generate-wrapper-with-specific-version-from-command-line
+Run the [following command](https://docs.gradle.org/2.4/release-notes.html#generate-wrapper-with-specific-version-from-command-line) to update the bundled Gradle wrapper: 
+
+```
 gradle wrapper --gradle-version 4.4.1
-Then, need to commit the new gradle wrapper files to the repo
+```
+
+(replacing 4.4.1 by the version you want to update to). Then, you have to commit the new Gradle wrapper files to the repo.
 
 ### Mode-specific tasks:
 
 1. Update Permissions.java with the latest documented permissions:
+
 ```
 cd mode
 gradle permissions
 ````
-2.Downloads and zips the gradle wrapper files required by the mode
+
+2. Downloads and zips the gradle wrapper files required by the mode when it runs in the PDE:
+
 ```
 cd mode
 gradle wrapper
 ```
-Add --rerun-tasks to the gradle command if the task does not run
+
+Add --rerun-tasks to the command if the Gradle says that the task is up-to-date and refuses to update.
 
