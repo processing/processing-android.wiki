@@ -121,10 +121,9 @@ The Android mode source can be imported into a new IntelliJ project quite easily
 
 ## Special tasks 
 
-These are some special tasks that only need to be run ocassianally to update the gradle wrapper included in the repo, or the
-permissions supported by the mode.
+These are some special tasks that only need to be run occasionally to update the Gradle wrapper included in the repo, or the Android permissions supported by the mode.
 
-### Update gradle wrapper for entire project:
+### Update Gradle wrapper for entire project:
 
 https://docs.gradle.org/2.4/release-notes.html#generate-wrapper-with-specific-version-from-command-line
 gradle wrapper --gradle-version 4.4.1
