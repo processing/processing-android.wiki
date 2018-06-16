@@ -13,7 +13,9 @@ Then, create a local.properties file in the root folder of the repo with the fol
 sdk.dir=<path to Android SDK>
 ```
 
-Once you created this file, you can create the Android mode distribution by running:
+If you are on Windows, use either double back slashes "\\" as the file separator, or forward slashes "/" (Unix-style). Otherwise, the build process will fail. Alternatively, the build script will try to create this file automatically if the ANDROID_SDK environmental variable is defined in the system.
+
+Once a valid local.properties is available, you can build the Android mode distribution by running:
 
 ```
 gradle dist 
