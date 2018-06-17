@@ -93,7 +93,7 @@ _Import > Projects from Git > Existing local repository > Select Processing fold
 6. Every time there is a change in the mode source (or in the core or VR libraries) you need to repackage the mode before running from Eclipse. To do so, run the “gradle dist” command in the processing-android root folder, as discussed in the before.
 7. Start processing-app from the run menu. The Android Mode should now be present in the Mode menu.
 8. In order to run a debug session including breakpoints in the source code, add the processing and processing-android folders in the Source tab of Run Configurations dialog.
-9. You could create a builder that created the mode distribution before launching the Processsing app, as suggested [here](https://stackoverflow.com/a/1560844) (did not test it).
+9. You could create a new builder that runs gradle dist every time the android-mode project is built by Eclipse. This is done by going to the project's properties, then to the Builders option and select New. There, you should set the working directory as the location of local processing-android repo, browse for the gradlew command to use in Location, and add dist as argument. This builder should be moved up before the default Java Builder.
 
 ## Running the Android mode from IntelliJ
 
