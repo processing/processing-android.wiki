@@ -14,4 +14,4 @@ gradle dist
 
 in case Gradle is already installed in your system. 
 
-The generated files for the core and VR libraries will be inside core/build/libs and libraries/vr/build/libs and will include the package and source jars, the md5 checksum, and the pom file with the specification of the Maven artifact. However, the generation of the pom file with Gradle is not yet complete, so a properly generated pom file is available in the core and vr folders as pom.xml. The jar, md5 and pom files should be renamed to processing-core-x.y.z.jar, processing-core-x.y.z-sources.jar, processing-core-x.y.z.jar.md5, and processing-core-x.y.z.pom (processing-vr in case of VR) manually before uploading to a local or remote Maven repository.
+The generated files for the core and VR libraries will be inside core/dist and mode/libraries/vr/dist and will include the package and source jars, the md5 checksum, and the pom file with the specification of the Maven artifact.
