@@ -103,8 +103,9 @@ The Android mode source can be imported into a new IntelliJ project quite easily
     * processing-core
     * processing-java (java)
 3. Goto Run > Edit Configurations and create a new Application configuration.
-    1. Set “Main class” to “Base (processing.app)”
-    2. And “Use classpath of module” to “processing-app”
+    1. Choose Java Application.
+    2. Set “Main class” to “Base (processing.app)”
+    3. And “Use classpath of module” to “processing-app”
 			
 ### III - Import android-mode project into IntelliJ
 
