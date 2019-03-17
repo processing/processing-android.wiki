@@ -1,4 +1,4 @@
-The Android core library follows very closely the structure of the Java core library. It is organized in four main packages:
+The Android core library follows very closely the structure of the [Java core library](https://github.com/processing/processing/tree/master/core). It is organized in four main packages:
 
 * processing.android: Classes that wrap the Android components and services required to create a Processing app, wallpaper, or watch face: PFragment, PWallpaper, etc. They should not be used directly from the sketch.
 * processing.core: Basic Processing classes, including PApplet, PGraphics, PImage, and PFont.
