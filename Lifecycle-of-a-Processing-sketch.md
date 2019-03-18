@@ -8,6 +8,7 @@ Every time you run a sketch from from the Android mode as a regular app, for exa
 void setup() {
   fullScreen(P2D);
 }
+
 void draw() {
   if (mousePressed) {
     ellipse(mouseX, mouseY, 50, 50);
@@ -23,16 +24,6 @@ For the code above, Processing will generate two separate java files, one holdin
 
 ```java
 package core_debug;
-
-import android.os.Bundle;
-import android.content.Intent;
-import android.view.ViewGroup;
-import android.widget.FrameLayout;
-import android.support.v7.app.AppCompatActivity;
-
-import processing.android.PFragment;
-import processing.android.CompatUtils;
-import processing.core.PApplet;
 
 public class MainActivity extends AppCompatActivity {
   private PApplet sketch;
@@ -62,6 +53,20 @@ public class MainActivity extends AppCompatActivity {
   public void onNewIntent(Intent intent) {
     if (sketch != null) {
       sketch.onNewIntent(intent);
+    }
+  }
+
+  @Override
+  public void onActivityResult(int requestCode, int resultCode, Intent data) {
+    if (sketch != null) {
+      sketch.onActivityResult(requestCode, resultCode, data);
+    }
+  }
+
+  @Override
+  public void onBackPressed() {
+    if (sketch != null) {
+      sketch.onBackPressed();
     }
   }
 }
