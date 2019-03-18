@@ -8,6 +8,8 @@ This wiki is concerned with the development of the Processing for Android projec
 
 [[Core library structure|Core-Library-Structure]]: How the core library is organized 
 
+[[Life cycle of a Processing sketch|Lifecycle-of-a-Processing-sketch]]: How a Processing sketch is run by the Android system
+
 [[Building Processing for Android|Building-Processing-for-Android]]: How to build the mode and the core library
 
 [[Building Maven artifacts|Building-Maven-artifacts]]: How to build core and VR artifacts to upload to a Maven repo
