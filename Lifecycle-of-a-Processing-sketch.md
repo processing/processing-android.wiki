@@ -20,7 +20,7 @@ Processing will automatically convert this code into a valid Android project, wh
 
 For the code above, Processing will generate two separate java files, one holding the sketch itself and another the [main activity](https://developer.android.com/reference/android/app/Activity.html) that will launch the sketch inside a [fragment](https://developer.android.com/guide/components/fragments.html) that contains nothing but our sketch:
 
-### Main Activity: 
+### MainActivity.java: 
 
 ```java
 package core_debug;
@@ -72,7 +72,7 @@ public class MainActivity extends AppCompatActivity {
 }
 ```
 
-### Processing sketch: 
+### Sketch.java: 
 
 ```java
 package core_debug;
@@ -106,8 +106,71 @@ There, we are creating an instance of our sketch and the containing [PFragment](
 
 ![Fragment lifecycle](https://user-images.githubusercontent.com/62246/54572178-8aa10b00-49bc-11e9-8adb-5d215e385620.png)
 
+## Running a sketch as a live wallpaper
 
+The life cycle of a live wallpaper is different from the above description because an Android wallpaper runs continuously in the background as a [service](https://developer.android.com/guide/components/services), and it does not have a main activity associated to it. If our sketch is the following:
 
+```processing
+int hue;
 
+void setup() {
+  fullScreen();
+  colorMode(HSB, 360, 100, 100);
+}
+
+void draw() {
+  background(hue % 360, 50, 50);
+  hue++;
+}
+```
+Processing will turn it into the following code files:
+
+### MainService.java: 
+
+```java
+package wallpaper;
+        
+import processing.android.PWallpaper;
+import processing.core.PApplet;
+        
+public class MainService extends PWallpaper {  
+  @Override
+  public PApplet createSketch() {
+    PApplet sketch = new Sketch();    
+    return sketch;
+  }
+}
+```
+
+### Sketch.java: 
+
+```java
+package wallpaper;
+
+import processing.core.PApplet;
+
+public class Sketch extends PApplet {
+  int hue;
+
+  public void settings() {
+    fullScreen();
+  }
+
+  public void setup() {
+    colorMode(HSB, 360, 100, 100);
+  }
+
+  public void draw() {
+    background(hue % 360, 50, 50);
+    hue++;
+  }
+}
+```
+
+The life cycle of a live wallpaper is simpler than that of a regular app (a wallpaper is an unbound service):
+
+![Service lifecycle](https://developer.android.com/images/service_lifecycle.png)
+
+However, the actual implementation of a wallpaper is contained in an inner class called [WallpaperEngine](https://github.com/processing/processing-android/blob/master/core/src/processing/android/PWallpaper.java#L36): the reason for this is that a wallpaper can have several [simultaneous engine instances](https://developer.android.com/reference/android/service/wallpaper/WallpaperService.Engine.html). For example, when the wallpaper is running in the background but the user also selected the wallpaper in the wallpaper picker. Each engine instance will create its own sketch instance.
 
 
