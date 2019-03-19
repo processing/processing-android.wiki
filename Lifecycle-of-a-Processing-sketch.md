@@ -173,4 +173,74 @@ The life cycle of a live wallpaper is simpler than that of a regular app (a wall
 
 However, the actual implementation of a wallpaper is contained in an inner class called [WallpaperEngine](https://github.com/processing/processing-android/blob/master/core/src/processing/android/PWallpaper.java#L36): the reason for this is that a wallpaper can have several [simultaneous engine instances](https://developer.android.com/reference/android/service/wallpaper/WallpaperService.Engine.html). For example, when the wallpaper is running in the background but the user also selected the wallpaper in the wallpaper picker. Each engine instance will create its own sketch instance. The wallpaper engine will only call the resume() or pause() functions in the sketch upon a visibility change in the wallpaper: resuming when the wallpaper becomes visible, and pausing when it is no longer so. Sketches in a wallpaper never get the start() or stop() functions called. 
 
+## Running a sketch as a watch face
 
+Watch faces work similarly to live wallpapers, as they are also services. If we start with a sketch like so:
+
+```processing
+void setup() { 
+  fullScreen();
+  frameRate(1);
+  textFont(createFont("Serif-Bold", 48 * displayDensity));
+  textAlign(CENTER, CENTER);
+  fill(255);  
+}
+
+public void draw() {
+  background(0);
+  if (wearInteractive()) {
+    String str = hour() + ":" + nfs(minute(), 2) + ":" + nfs(second(), 2);
+    text(str, width/2, height/2);     
+  }  
+}
+```
+
+Processing will generate the following two files:
+
+### MainService.java: 
+
+```java
+package watchface;
+        
+import processing.android.PWatchFaceCanvas;
+import processing.core.PApplet;
+
+public class MainService extends PWatchFaceCanvas {
+  @Override
+  public PApplet createSketch() {
+    PApplet sketch = new Sketch();    
+    return sketch;
+  }
+}
+```
+
+### Sketch.java: 
+
+```java
+package watchface;
+
+import processing.core.PApplet; 
+
+public class Sketch extends PApplet {
+  public void settings() {  
+    fullScreen();
+  }
+
+  public void setup() {  
+    frameRate(1);
+    textFont(createFont("Serif-Bold", 48 * displayDensity));
+    textAlign(CENTER, CENTER);
+    fill(255);  
+  }
+
+  public void draw() {
+    background(0);
+    if (wearInteractive()) {
+      String str = hour() + ":" + nfs(minute(), 2) + ":" + nfs(second(), 2);
+      text(str, width/2, height/2);     
+    }  
+  }
+}
+```
+
+The service behind a watch face is very similar to that of a live wallpaper, in fact the [WatchFaceService ](https://developer.android.com/reference/android/support/wearable/watchface/WatchFaceService) class is a subclass of WallpaperService. 
