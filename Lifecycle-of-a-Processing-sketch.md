@@ -102,9 +102,9 @@ PFragment fragment = new PFragment(sketch);
 fragment.setView(frame, this);
 ```
 
-There, we are creating an instance of our sketch and the containing [PFragment](https://github.com/processing/processing-android/blob/master/core/src/processing/android/PFragment.java) (which is a subclass of Android's Fragment, specialized to contain Processing sketches and part of the Processing core library for Android), passing the sketch to the fragment, and then setting the [FrameLayout](https://developer.android.com/reference/android/widget/FrameLayout.html) [view object](https://developer.android.com/reference/android/view/View.html) we created earlier as the view where the PFragment will be added to as part of the activity layout. With these steps, our sketch will be properly initialized and the rendering thread will be launched when the onCreateView() method of the PFragment is called:
+There, we are creating an instance of our sketch and the containing [PFragment](https://github.com/processing/processing-android/blob/master/core/src/processing/android/PFragment.java) (which is a subclass of Android's Fragment, specialized to contain Processing sketches and part of the Processing core library for Android), passing the sketch to the fragment, and then setting the [FrameLayout](https://developer.android.com/reference/android/widget/FrameLayout.html) [view object](https://developer.android.com/reference/android/view/View.html) we created earlier as the view where the PFragment will be added to as part of the activity layout. With these steps, our sketch will be properly initialized and the rendering thread will be launched when the onCreateView() method of the PFragment is called. The different life cycle events triggered by the Android system on the PFragment object -onStart(), onResume(), etc.- will call the corresponding functions in the sketch -start(), resume(), etc.- that the user can use to handle these situations:
 
-![Fragment lifecycle](https://user-images.githubusercontent.com/62246/54572081-f040c780-49bb-11e9-97b3-1a40239d4126.png)
+![Fragment lifecycle](https://user-images.githubusercontent.com/62246/54572178-8aa10b00-49bc-11e9-8adb-5d215e385620.png)
 
 
 
