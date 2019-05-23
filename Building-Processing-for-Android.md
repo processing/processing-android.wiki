@@ -29,7 +29,7 @@ This assumes you have Gradle (version 4.1 or higher) available globally in your 
 
 and will download all the required gradle files for proceed with the build process.
 
-If the build process of all modules concludes succesfully, the AndroidMode.zip and the AndroidMode.txt files will be stored in the dist subfolder.
+If the build process of all modules concludes successfully, the AndroidMode.zip and the AndroidMode.txt files will be stored in the dist subfolder.
 
 The jar, md5, and pom files needed to upload processing-core and processing-vr to JCenter are also generated inside core/dist and mode/libraries/vr/dist
 
