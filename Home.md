@@ -16,4 +16,6 @@ This wiki is concerned with the development of the Processing for Android projec
 
 [[Building Maven artifacts|Building-Maven-artifacts]]: How to build core and VR artifacts to upload to a Maven repo
 
+[[Creating translations|Creating-translations]]: How to contribute translations of the website and mode
+
 [[Old wiki|Old-Wiki]]: Contents of the old wiki page (prior to 13 June 2016)
