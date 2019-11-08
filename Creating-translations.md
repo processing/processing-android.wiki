@@ -1,4 +1,4 @@
-To facilitate access to non-English speaking users, both the [main website](https://android.processing.org/) and the text messages in the Android mode itself can be translated into other languages.
+To facilitate access to non-English speaking users, both the [main website](https://android.processing.org/) and the text messages in the Android mode itself can be translated into other languages. Contributions are enormously appreciated to make Processing for Android available in as many languages as possible.
 
 ## Translating the website
 
