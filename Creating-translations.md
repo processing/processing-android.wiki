@@ -11,3 +11,7 @@ The Processing for Android website is composed entirely of static html files, pn
 5. Push your translated files to your forked repo, and then create a [pull request](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request) against the master repo.
 
 Once we receive the pull request with the translation, we will review it, merge into the repo, and update the live website if everything looks correct.
+
+## Translating the mode
+
+The text in the user interface of the Android mode can also be translated into new languages. All the original text strings in English are stored in [this properties file](https://github.com/processing/processing-android/blob/master/mode/languages/mode.properties). All you need to do is to replace all the English strings by the corresponding translations (but not the name of the string, which should remain in English). Then you can create a pull request including the new properties file with the name being mode_XX.properties, where XX is the 2-letter language code.
