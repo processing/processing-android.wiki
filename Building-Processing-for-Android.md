@@ -2,7 +2,7 @@ The build system of Processing or Android is entirely based on [Gradle](https://
 
 ## Building everything with Gradle
 
-The build system uses gradle to build processing core and mode, the vr library, and the SDK Downloader tool, and to create the
+The build system uses gradle to build processing core and mode, the VR and AR libraries, and the SDK Downloader tool, and to create the
 Android mode package ready to use. 
 
 First of all, download and install the Android SDK. All you need are the command line tools (available at the bottom of [this page](https://developer.android.com/studio/index.html#downloads)). Using the command line tools, you can download all the required components of the Android SDK. In order to build the Android mode, you only need to install the Android SDK Tools, the SDK Platform-tools, the Build-tools, and the SDK Platform for Android 8 (API 26).
