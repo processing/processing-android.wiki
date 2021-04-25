@@ -5,7 +5,22 @@ The build system of Processing or Android is entirely based on [Gradle](https://
 The build system uses gradle to build processing core and mode, the VR and AR libraries, and the SDK Downloader tool, and to create the
 Android mode package ready to use. 
 
-First of all, download and install the Android SDK. All you need are the command line tools (available at the bottom of [this page](https://developer.android.com/studio/index.html#downloads)). Using the command line tools, you can download all the required components of the Android SDK. In order to build the Android mode, you only need to install the Android SDK Tools, the SDK Platform-tools, the Build-tools, and the SDK Platform for Android 8 (API 26).
+The first step is to install the Android SDK. This can be done manually with the command line tools available at the bottom of [this page](https://developer.android.com/studio/index.html#downloads) under the "Command line tools only" section, where you can download the one corresponding to the Operating System you are using (Windows, Mac, or Linux). Unzip the zip file and move the contents of the resulting ```cmdline-tools``` folder into ```<path to SDK>/cmdline-tools/latest```. For example (on Mac, and replacing with the correct version number and SKD folder):
+
+```
+unzip commandlinetools-mac-6858069_latest.zip
+mkdir ~/android-devel/SDK
+mkdir ~/android-devel/SDK/cmdline-tools
+mkdir ~/android-devel/SDK/cmdline-tools
+mv cmdline-tools ~/android-devel/SDK/cmdline-tools/latest
+```
+
+One the command lines tools are placed in the SDK location, you can use the [sdkmanager](https://developer.android.com/studio/command-line/sdkmanager) to download the necessary components of the SDK:
+
+```
+cd ~/android-devel/SDK/cmdline-tools
+./sdkmanager "platform-tools" "platforms;android-29"
+```
 
 Then, create a local.properties file in the root folder of the repo with the following contents:
 
@@ -13,7 +28,7 @@ Then, create a local.properties file in the root folder of the repo with the fol
 sdk.dir=<path to Android SDK>
 ```
 
-If you are on Windows, use either double back slashes "\\" as the file separator, or forward slashes "/" (Unix-style). Otherwise, the build process will fail. Alternatively, the build script will try to create this file automatically if the ANDROID_SDK environmental variable is defined in the system.
+In the case the previous examples, <path to Android SDK> should be ```~/android-devel/SDK/``` but you can use any other location of your preference. If you are on Windows, use either double back slashes "\\" as the file separator, or forward slashes "/" (Unix-style). Otherwise, the build process will fail. Alternatively, the build script will try to create this file automatically if the ANDROID_SDK environmental variable is defined in the system.
 
 Once a valid local.properties is available, you can build the Android mode distribution by running:
 
