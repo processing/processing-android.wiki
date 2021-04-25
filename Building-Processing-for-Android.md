@@ -139,10 +139,10 @@ These are some special tasks that only need to be run occasionally to update the
 Run the [following command](https://docs.gradle.org/2.4/release-notes.html#generate-wrapper-with-specific-version-from-command-line) to update the bundled Gradle wrapper: 
 
 ```
-gradle wrapper --gradle-version 5.6.2
+gradle wrapper --gradle-version 6.5
 ```
 
-(replacing 5.6.2 by the version you want to update to). Then, you have to commit the new Gradle wrapper files to the repo.
+(replacing 6.5 by the version you want to update to). Then, you have to commit the new Gradle wrapper files to the repo.
 
 ### Mode-specific tasks:
 
