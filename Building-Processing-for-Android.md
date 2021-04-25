@@ -11,7 +11,6 @@ The first step is to install the Android SDK. This can be done manually with the
 unzip commandlinetools-mac-6858069_latest.zip
 mkdir ~/android-devel/SDK
 mkdir ~/android-devel/SDK/cmdline-tools
-mkdir ~/android-devel/SDK/cmdline-tools
 mv cmdline-tools ~/android-devel/SDK/cmdline-tools/latest
 ```
 
