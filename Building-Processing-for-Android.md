@@ -162,10 +162,16 @@ gradle wrapper --gradle-version 6.5
 
 ### Mode-specific tasks:
 
-1. Update Permissions.java with the latest documented permissions:
+1. Update Permissions.java with the latest documented permissions. First make sure to install required dependencies to run this target with:
 
 ```
 cd mode
+pip install -r scripts/requirements.txt
+```
+
+and then:
+
+```
 gradle permissions
 ````
 
