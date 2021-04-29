@@ -158,7 +158,7 @@ Run the [following command](https://docs.gradle.org/2.4/release-notes.html#gener
 gradle wrapper --gradle-version 6.5
 ```
 
-(replacing 6.5 by the version of Gradle you want to update to). Then, you have to commit the new Gradle wrapper files to the repo. If no version is provided, then the gradle version in the ```mode/versions.properties``` file is used instead.
+(replacing 6.5 by the version of Gradle you want to update to). Then, you have to commit the new Gradle wrapper files to the repo. If no version is provided, then the ```gradle-wrapper``` version in the ```mode/versions.properties``` file is used instead.
 
 Add --rerun-tasks to the command if the Gradle says that the task is up-to-date and refuses to update.
 
