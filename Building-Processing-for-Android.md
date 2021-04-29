@@ -158,15 +158,16 @@ Run the [following command](https://docs.gradle.org/2.4/release-notes.html#gener
 gradle wrapper --gradle-version 6.5
 ```
 
-(replacing 6.5 by the version you want to update to). Then, you have to commit the new Gradle wrapper files to the repo.
+(replacing 6.5 by the version of Gradle you want to update to). Then, you have to commit the new Gradle wrapper files to the repo. If no version is provided, then the gradle version in the ```mode/versions.properties``` file is used instead.
 
-### Mode-specific tasks:
+Add --rerun-tasks to the command if the Gradle says that the task is up-to-date and refuses to update.
 
-1. Update Permissions.java with the latest documented permissions. First make sure to install required dependencies to run this target with:
+### Update Permissions.java with the latest documented permissions
+
+First make sure to install required dependencies to run this target with:
 
 ```
-cd mode
-pip install -r scripts/requirements.txt
+pip install -r mode/scripts/requirements.txt
 ```
 
 and then:
@@ -174,13 +175,3 @@ and then:
 ```
 gradle permissions
 ````
-
-2. Downloads and zips the gradle wrapper files required by the mode when it runs in the PDE:
-
-```
-cd mode
-gradle wrapper
-```
-
-Add --rerun-tasks to the command if the Gradle says that the task is up-to-date and refuses to update.
-
