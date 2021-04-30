@@ -29,41 +29,21 @@ sdk.dir=<path to Android SDK>
 
 In the case the previous examples, <path to Android SDK> should be ```~/android-devel/SDK/``` but you can use any other location of your preference. If you are on Windows, use either double back slashes "\\" as the file separator, or forward slashes "/" (Unix-style). Otherwise, the build process will fail. Alternatively, the build script will try to create this file automatically if the ANDROID_SDK environmental variable is defined in the system.
 
-Once a valid local.properties is available, you first have to create the files required for publication of the core, VR, and AR artifacts on [JitPack](https://jitpack.io/) using the following commands:
-
-```
-gradle generatePomFileForCorePublication
-gradle generatePomFileForArPublication
-gradle generatePomFileForVrPublication
-```
-
-or combined in a single command:
-
-```
-gradle generatePomFileForCorePublication generatePomFileForArPublication generatePomFileForVrPublication
-```
-
-This assumes you have Gradle (version 6 or higher) available system-wide (binary releases can be downloaded from [here](https://gradle.org/releases/)), alternatively you can use the [Gradle wrapper](https://docs.gradle.org/current/userguide/gradle_wrapper.html), which is included with the mode:
-
-```
-./gradlew generatePomFileForCorePublication generatePomFileForArPublication generatePomFileForVrPublication
-```
-
-Once this is done, you can build the Android mode distribution by running:
+Once a valid local.properties is available, you can build the Android mode distribution by running:
 
 ```
 gradle dist 
 ```
 
-or 
+This assumes you have Gradle (version 6 or higher) available system-wide (binary releases can be downloaded from [here](https://gradle.org/releases/)), alternatively you can use the [Gradle wrapper](https://docs.gradle.org/current/userguide/gradle_wrapper.html), which is included with the mode:
 
 ```
 ./gradlew clean
 ```
 
-if using Gradle wrapper. This will download all the required files to proceed with the build and distribution process.
+This will download all the required files to proceed with the build and distribution process. 
 
-If the build process of all modules concludes successfully, the AndroidMode.zip and the AndroidMode.txt files will be stored inside the ```dist``` subfolder. The jar, md5, and pom files needed to upload processing-core, processing-vr, and processing-ar to JitPack are also generated inside ```core/dist```, ```mode/libraries/vr/dist```, and ```mode/libraries/ar/dist```.
+If the build process of all modules concludes successfully, the AndroidMode.zip and the AndroidMode.txt files will be stored inside the ```dist``` subfolder.
 
 Clean all build files with:
 
