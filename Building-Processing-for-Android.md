@@ -17,7 +17,7 @@ mv cmdline-tools ~/android-devel/SDK/cmdline-tools/latest
 One the command lines tools are placed in the SDK location, you can use the [sdkmanager](https://developer.android.com/studio/command-line/sdkmanager) to download the necessary components of the SDK:
 
 ```
-cd ~/android-devel/SDK/cmdline-tools
+cd ~/android-devel/SDK/cmdline-tools/latest/bin
 ./sdkmanager "platform-tools" "platforms;android-29"
 ```
 
