@@ -5,7 +5,7 @@ The build system of Processing or Android is entirely based on [Gradle](https://
 The build system uses gradle to build processing core and mode, the VR and AR libraries, and the SDK Downloader tool, and to create the
 Android mode package ready to use. 
 
-The first step is to install the Android SDK. This can be done manually with the command line tools available at the bottom of [this page](https://developer.android.com/studio/index.html#downloads) under the "Command line tools only" section, where you can download the one corresponding to the Operating System you are using (Windows, Mac, or Linux). Unzip the zip file and move the contents of the resulting ```cmdline-tools``` folder into ```<path to SDK>/cmdline-tools/latest```. For example (on Mac, and replacing with the correct version number and SKD folder):
+The first step is to install the Android SDK. This can be done manually with the command line tools available at the bottom of [this page](https://developer.android.com/studio/index.html#downloads) under the "Command line tools only" section, where you can download the one corresponding to the Operating System you are using (Windows, Mac, or Linux). Unzip the zip file and move the contents of the resulting ```cmdline-tools``` folder into ```<path to SDK>/cmdline-tools/latest```. For example (on Mac, and replacing with the correct version number and SDK folder):
 
 ```
 unzip commandlinetools-mac-6858069_latest.zip
@@ -18,7 +18,7 @@ One the command lines tools are placed in the SDK location, you can use the [sdk
 
 ```
 cd ~/android-devel/SDK/cmdline-tools/latest/bin
-./sdkmanager "platform-tools" "platforms;android-29"
+./sdkmanager "platform-tools" "platforms;android-30"
 ```
 
 Then, create a local.properties file in the root folder of the repo with the following contents:
@@ -35,7 +35,7 @@ Once a valid local.properties is available, you can build the Android mode distr
 gradle dist 
 ```
 
-This assumes you have Gradle (version 6 or higher) available system-wide (binary releases can be downloaded from [here](https://gradle.org/releases/)), alternatively you can use the [Gradle wrapper](https://docs.gradle.org/current/userguide/gradle_wrapper.html), which is included with the mode:
+This assumes you have Gradle (version 7 or higher) available system-wide (binary releases can be downloaded from [here](https://gradle.org/releases/)), alternatively you can use the [Gradle wrapper](https://docs.gradle.org/current/userguide/gradle_wrapper.html), which is included with the mode:
 
 ```
 ./gradlew clean
@@ -67,15 +67,15 @@ Import the folder ```debug``` into Android Studio, okay the Gradle Sync dialog t
 
 The Android mode is a Java project that can be developed from a Java IDE such as Eclipse or IntelliJ. The Eclipse project files are included, and the steps required to get the mode to run from Eclipse are as follows:
 
-### I - Setting up Processing
+### I - Setting up Processing 4
 
-Since we only require [processing](https://github.com/processing/processing) as a dependency, perform a shallow clone of the processing repo and build it by running ant in the processing/build folder, as detailed in the [build instructions for Processing](https://github.com/processing/processing/wiki/Build-Instructions):
+Since we only require [Processing 4](https://github.com/processing/processing4) as a dependency, perform a shallow clone of the Processing 4 repo and build it by running ant in the processing/build folder, as detailed in the [build instructions for Processing 4](https://github.com/processing/processing4/blob/main/build/README.md):
 
-```git clone https://github.com/processing/processing.git --depth 1``` 
+```git clone https://github.com/processing/processing4.git --depth 1``` 
 
-### II - Import Processing repos into Eclipse
+### II - Import Processing 4 repos into Eclipse
 
-1. Import the Processing repo into Eclipse:
+1. Import the Processing 4 repo into Eclipse:
 _Import > Projects from Git > Existing local repository > Select Processing folder > Import existing eclipse project_
 2. Select:
     * processing-app
@@ -103,15 +103,16 @@ _Import > Projects from Git > Existing local repository > Select Processing fold
 
 ## Running the Android mode from IntelliJ
 
-The Android mode source can be imported into a new IntelliJ project quite easily. As with Eclipse, we need to clone the Processing repo first. Then:
+The Android mode source can be imported into a new IntelliJ project quite easily. As with Eclipse, we need to clone the Processing 4 repo first. Then:
 
-### II - Import Processing repos into IntelliJ
+### II - Import Processing 4 repos into IntelliJ
 
-1. Import the repo into IntelliJ: _Import Project > Select Processing folder > Import from external model (Eclipse)_
+1. Import the repo into IntelliJ: _Import Project > Select Processing 4 folder > Import from external model (Eclipse)_
+   See the section [Import a project with settings](https://www.jetbrains.com/help/idea/import-project-from-eclipse-page-1.html#import-project) in the IntelliJ online documentation for more info.
 2. In the “Select Eclipse projects to import” window, select
     * processing-app 
     * processing-core
-    * processing-java (java)
+    * processing-java
 3. Goto Run > Edit Configurations and create a new Application configuration.
     1. Choose Java Application.
     2. Set “Main class” to “Base (processing.app)”
@@ -119,12 +120,13 @@ The Android mode source can be imported into a new IntelliJ project quite easily
 			
 ### III - Import android-mode project into IntelliJ
 
-1. Go to _File > Project Structure > Modules > Add > Import Module > Select Processing-Android folder > Import module from external model (Eclipse) > Select all projects_
-2. Go to _File > Settings > Appearance & Behaviour > Path Variables_ and set the ANDROID_SDK and ANDROID_JAR variable’s (create if not present) values to your Android SDK path and the android.jar file located in the platforms/android-xx folder of the SDK (where xx is the Android API level), respectively. Also create a new variable called PROC_AND (or anything you want) and set its value to ```<path to processing-android repo>/mode```.
-3. Run the "gradle dist" command in the processing-android folder to build the core library and the mode.
-4. Set the VM options parameter of the run configuration to ```-Dusemode=processing.mode.android.AndroidMode:$VAR$```. Replace VAR with the variable you created in step 2 (e.g.: PROC_AND). 
-5. Run the project. The Android Mode should now be present in the Mode menu.
-6. The "gradle dist" step can be made it automatically by check the 'Before launch' section for your run config.
+1. Go to _File > Project Structure > Modules > Add > Import Module > Select Processing-Android folder > Import module from external model (Eclipse) > Select mode and SDKUpdater projects projects only_
+2. Rename the mode module as android-mode, you may also need to fix some of the autogenerated module dependencies in IntelliJ (such as JDJ or libraries) to make sure that there are no dependency errors.
+3. Go to _File > Settings > Appearance & Behaviour > Path Variables_ and set the ANDROID_SDK and ANDROID_JAR variable’s (create if not present) values to your Android SDK path and the android.jar file located in the platforms/android-xx folder of the SDK (where xx is the Android API level), respectively. Also create a new variable called PROC_AND (or anything you want) and set its value to ```<path to processing-android repo>/mode```.
+4. Run the "gradle dist" command in the processing-android folder to build the core library and the mode.
+5. Set the VM options parameter of the run configuration to ```-Dusemode=processing.mode.android.AndroidMode:$VAR$```. Replace VAR with the variable you created in step 2 (e.g.: PROC_AND). 
+6. Run the project. The Android Mode should now be present in the Mode menu.
+7. The "gradle dist" step can be made it automatically by check the 'Before launch' section for your run config.
 
 ## Special tasks 
 
