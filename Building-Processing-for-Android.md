@@ -38,7 +38,7 @@ gradle dist
 This assumes you have Gradle (version 7 or higher) available system-wide (binary releases can be downloaded from [here](https://gradle.org/releases/)), alternatively you can use the [Gradle wrapper](https://docs.gradle.org/current/userguide/gradle_wrapper.html), which is included with the mode:
 
 ```
-./gradlew clean
+./gradlew dist
 ```
 
 This will download all the required files to proceed with the build and distribution process. 
