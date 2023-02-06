@@ -18,7 +18,7 @@ One the command lines tools are placed in the SDK location, you can use the [sdk
 
 ```
 cd ~/android-devel/SDK/cmdline-tools/latest/bin
-./sdkmanager "platform-tools" "platforms;android-31"
+./sdkmanager "platform-tools" "platforms;android-33"
 ```
 
 Then, create a local.properties file in the root folder of the repo with the following contents:
