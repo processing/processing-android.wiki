@@ -35,7 +35,7 @@ Once a valid local.properties is available, you can build the Android mode distr
 gradle dist 
 ```
 
-This assumes you have Gradle (version 7 or higher) available system-wide (binary releases can be downloaded from [here](https://gradle.org/releases/)), alternatively you can use the [Gradle wrapper](https://docs.gradle.org/current/userguide/gradle_wrapper.html), which is included with the mode:
+This assumes you have Gradle version 7 (version 8 is not yet supported) available system-wide (binary releases can be downloaded from [here](https://gradle.org/releases/)), alternatively you can use the [Gradle wrapper](https://docs.gradle.org/current/userguide/gradle_wrapper.html), which is included with the mode:
 
 ```
 ./gradlew dist
