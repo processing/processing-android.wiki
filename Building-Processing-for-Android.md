@@ -137,10 +137,10 @@ These are some special tasks that only need to be run occasionally to update the
 Run the [following command](https://docs.gradle.org/current/userguide/gradle_wrapper.html#sec:adding_wrapper) to update the bundled Gradle wrapper: 
 
 ```
-gradle wrapper --gradle-version 6.5
+gradle wrapper --gradle-version 7.4.2
 ```
 
-(replacing 6.5 by the version of Gradle you want to update to). Then, you have to commit the new Gradle wrapper files to the repo. If no version is provided, then the ```gradle-wrapper``` version in the ```mode/versions.properties``` file is used instead.
+(replacing 7.4.2 by the version of Gradle you want to update to). Then, you have to commit the new Gradle wrapper files to the repo. If no version is provided, then the ```gradle-wrapper``` version in the ```mode/versions.properties``` file is used instead.
 
 Add --rerun-tasks to the command if the Gradle says that the task is up-to-date and refuses to update.
 
