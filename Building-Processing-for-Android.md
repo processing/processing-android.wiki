@@ -134,7 +134,7 @@ These are some special tasks that only need to be run occasionally to update the
 
 ### Update Gradle wrapper for entire project:
 
-Run the [following command](https://docs.gradle.org/2.4/release-notes.html#generate-wrapper-with-specific-version-from-command-line) to update the bundled Gradle wrapper: 
+Run the [following command](https://docs.gradle.org/current/userguide/gradle_wrapper.html#sec:adding_wrapper) to update the bundled Gradle wrapper: 
 
 ```
 gradle wrapper --gradle-version 6.5
