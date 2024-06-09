@@ -32,10 +32,11 @@ In the case the previous examples, <path to Android SDK> should be ```~/android-
 Once a valid local.properties is available, you can build the Android mode distribution by running:
 
 ```
+cd processing
 gradle dist 
 ```
 
-This assumes you have Gradle version 7 (version 8 is not yet supported) available system-wide (binary releases can be downloaded from [here](https://gradle.org/releases/)), alternatively you can use the [Gradle wrapper](https://docs.gradle.org/current/userguide/gradle_wrapper.html), which is included with the mode:
+Note that you first need to change into the processing subfolder, which contains all the source code files needed to build the mode. This also assumes you have Gradle version 7 (version 8 is not yet supported) available system-wide (binary releases can be downloaded from [here](https://gradle.org/releases/)), alternatively you can use the [Gradle wrapper](https://docs.gradle.org/current/userguide/gradle_wrapper.html), which is included with the mode:
 
 ```
 ./gradlew dist
@@ -43,7 +44,7 @@ This assumes you have Gradle version 7 (version 8 is not yet supported) availabl
 
 This will download all the required files to proceed with the build and distribution process. 
 
-If the build process of all modules concludes successfully, the AndroidMode.zip and the AndroidMode.txt files will be stored inside the ```dist``` subfolder.
+If the build process of all modules concludes successfully, the AndroidMode.zip and the AndroidMode.txt files will be stored inside the ```processing/dist```.
 
 Clean all build files with:
 
