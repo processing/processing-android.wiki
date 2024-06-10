@@ -2,8 +2,8 @@
 
 1) Create a new tag for the version to be released, from command line. For example:
 ```
-git tag -a android-410 b06a718 -m "android-410"
-git push origin android-410
+git tag -a android-412 b06a718 -m "android-412"
+git push origin android-412
 ```
 ```b06a718``` would be the commit hash, but is not needed if the tag correspond to the latest commit.
 
