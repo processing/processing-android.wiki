@@ -6,6 +6,10 @@ This wiki is concerned with the development of the Processing for Android projec
 
 [[Building Processing for Android|Building-Processing-for-Android]]: How to build the mode and the core library
 
+[[Creating new releases of the mode|Creating-new-releases-of-the-mode]]: How to tag and release a new version of the Android mode
+
+[[Updating the Maven repository with new releases|Updating--the-maven-repository-with-new-releases]]: How to release a new version of the core library using the Maven repository hosted in the repo
+
 [[Core library structure|Core-Library-Structure]]: How the core library is organized 
 
 [[Android mode structure|Android-Mode-Structure]]: How the Android mode is organized 
