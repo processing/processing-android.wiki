@@ -6,6 +6,9 @@ git tag -a android-410 b06a718 -m "android-410"
 git push origin android-410
 ```
 b06a718 would be the commit hash, but is not needed if the tag correspond to the latest commit.
+
 2) In the releases page, change the tag of the latest release from latest to the previous tag
+
 3) Delete the latest tag
+
 4) Create the new release, recreating the latest tag
