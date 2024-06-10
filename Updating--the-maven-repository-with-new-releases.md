@@ -14,6 +14,9 @@ Place the processing-core-x.y.z.jar from building the core library into ../pkgs 
 
 ```
 ./release.sh x.y.z
+git add *
+git commit -m "Uploaded files for release x.y.z"
+git push
 ```
 
 ## Importing into Gradle projects
